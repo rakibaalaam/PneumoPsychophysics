@@ -1,0 +1,7 @@
+cohort,images,identical_to_training_or_validation
+K_test,624,0
+R_ped,847,0
+R_test,2803,0
+R_test_nn,2278,0
+V_test,3838,0
+V_test_nn,1000,0

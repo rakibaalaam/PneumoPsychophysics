@@ -1,0 +1,84 @@
+   cohort  images  positives  negatives  patients  age_min  age_max
+    K_val     717        516        201       409      NaN      NaN
+    R_val    1402        563        839      1402     18.0     91.0
+   K_test     624        390        234       427      NaN      NaN
+   R_test    2803       1126       1677      2803     18.0     88.0
+R_test_nn    2278          0       2278      2278     18.0     90.0
+    R_ped     847        385        462       847      1.0     17.0
+   V_test    3838        838       3000      3838      NaN      NaN
+V_test_nn    1000          0       1000      1000      NaN      NaN
+  K_train    4515       3367       1148      2452      NaN      NaN
+  R_train    4515       1813       2702      4515      NaN      NaN
+VinDr PSI backgrounds: 100; also in the VinDr evaluation cohort: 100 (excluded from the AUC used for RQ2, which therefore uses 3738 images)
+[K-trained] RSNA children minus RSNA adults: -0.078 to -0.030; CIs exclude 0 in 8/8; Kermany children minus RSNA children: +0.079 to +0.141
+[R-trained] RSNA children minus RSNA adults: -0.029 to -0.013; CIs exclude 0 in 8/8; Kermany children minus RSNA children: -0.076 to -0.034
+Location-known CHO recomputed vs released (K): max |diff PC| = 0.000
+Location-known CHO recomputed vs released (R): max |diff PC| = 0.000
+Location-known CHO recomputed vs released (V): max |diff PC| = 0.000
+[search CHO] 343 s
+background       observer         morph  best_size  slope_below  slope_above       psi                  pc_by_size_at_c027
+         K location-known consolidation       0.35    -0.231725     0.367677  0.388512 0.867;0.903;0.926;0.846;0.820;0.825
+         K location-known  interstitial       0.25    -0.154626     0.284076  0.222595 0.715;0.681;0.723;0.703;0.665;0.679
+         K         search consolidation       0.25    -0.070295     0.096350  0.041702 0.518;0.561;0.537;0.522;0.524;0.507
+         K         search  interstitial        NaN          NaN          NaN -0.008357 0.478;0.490;0.499;0.481;0.507;0.493
+         R location-known consolidation       0.15          NaN     0.589438  0.410048 0.966;0.944;0.931;0.847;0.741;0.741
+         R location-known  interstitial       0.15          NaN     0.672562  0.264262 0.842;0.710;0.800;0.670;0.633;0.618
+         R         search consolidation       0.15          NaN     0.226008  0.069833 0.623;0.632;0.585;0.528;0.495;0.461
+         R         search  interstitial       0.35    -0.048208     0.368271  0.004769 0.496;0.500;0.551;0.515;0.491;0.482
+         V location-known consolidation       0.15          NaN     0.461506  0.336025 0.788;0.724;0.783;0.725;0.638;0.696
+         V location-known  interstitial       0.15          NaN     0.419616  0.202033 0.595;0.598;0.658;0.620;0.518;0.585
+         V         search consolidation       0.15          NaN     0.145039  0.022092 0.560;0.497;0.483;0.484;0.495;0.483
+         V         search  interstitial       0.25    -0.206021     0.212611 -0.011050 0.510;0.493;0.491;0.481;0.488;0.463
+[texture] extraction 1129 s; same 600 lesions as the released table: True; sigma=6 c_eq vs released: max |diff| = 1.11e-16
+  sigma=6 R: median c_eq 0.136, noise-floor median 0.007, share above 95th pct of noise floor 0.34
+  sigma=6 V: median c_eq 0.165, noise-floor median -0.003, share above 95th pct of noise floor 0.40
+  sigma=1.5 R: median c_eq 0.128, noise-floor median 0.008, share above 95th pct of noise floor 0.33
+  sigma=1.5 V: median c_eq 0.159, noise-floor median -0.002, share above 95th pct of noise floor 0.39
+[texture] K_resnet50_s0 scored (313 s elapsed)
+[texture] K_densenet121_s0 scored (702 s elapsed)
+[texture] K_densenet_cxr_s0 scored (978 s elapsed)
+[texture] K_effnet_b0_s0 scored (1095 s elapsed)
+[texture] K_mobilenet_v3_s0 scored (1160 s elapsed)
+[texture] K_convnext_t_s0 scored (1411 s elapsed)
+[texture] K_deit_s_s0 scored (1634 s elapsed)
+[texture] K_swin_t_s0 scored (1940 s elapsed)
+[texture] R_resnet50_s0 scored (2218 s elapsed)
+[texture] R_densenet121_s0 scored (2503 s elapsed)
+[texture] R_densenet_cxr_s0 scored (2796 s elapsed)
+[texture] R_effnet_b0_s0 scored (2925 s elapsed)
+[texture] R_mobilenet_v3_s0 scored (3007 s elapsed)
+[texture] R_convnext_t_s0 scored (3266 s elapsed)
+[texture] R_deit_s_s0 scored (3483 s elapsed)
+[texture] R_swin_t_s0 scored (3831 s elapsed)
+[texture] K_resnet50_s1 scored (4141 s elapsed)
+[texture] K_densenet121_s1 scored (4467 s elapsed)
+[texture] K_densenet_cxr_s1 scored (4796 s elapsed)
+[texture] K_effnet_b0_s1 scored (4928 s elapsed)
+[texture] K_mobilenet_v3_s1 scored (5010 s elapsed)
+[texture] K_convnext_t_s1 scored (5283 s elapsed)
+[texture] K_deit_s_s1 scored (5508 s elapsed)
+[texture] K_swin_t_s1 scored (5799 s elapsed)
+[texture] R_resnet50_s1 scored (6096 s elapsed)
+[texture] R_densenet121_s1 scored (6405 s elapsed)
+[texture] R_densenet_cxr_s1 scored (6677 s elapsed)
+[texture] R_effnet_b0_s1 scored (6811 s elapsed)
+[texture] R_mobilenet_v3_s1 scored (6887 s elapsed)
+[texture] R_convnext_t_s1 scored (7160 s elapsed)
+[texture] R_deit_s_s1 scored (7403 s elapsed)
+[texture] R_swin_t_s1 scored (7762 s elapsed)
+[texture] K_resnet50_s2 scored (8090 s elapsed)
+[texture] K_densenet121_s2 scored (8412 s elapsed)
+[texture] K_densenet_cxr_s2 scored (8714 s elapsed)
+[texture] K_effnet_b0_s2 scored (8835 s elapsed)
+[texture] K_mobilenet_v3_s2 scored (8908 s elapsed)
+[texture] K_convnext_t_s2 scored (9226 s elapsed)
+[texture] K_deit_s_s2 scored (9471 s elapsed)
+[texture] K_swin_t_s2 scored (9803 s elapsed)
+[texture] R_resnet50_s2 scored (10088 s elapsed)
+[texture] R_densenet121_s2 scored (10394 s elapsed)
+[texture] R_densenet_cxr_s2 scored (10701 s elapsed)
+[texture] R_effnet_b0_s2 scored (10851 s elapsed)
+[texture] R_mobilenet_v3_s2 scored (10943 s elapsed)
+[texture] R_convnext_t_s2 scored (11234 s elapsed)
+[texture] R_deit_s_s2 scored (11472 s elapsed)
+[texture] R_swin_t_s2 scored (11817 s elapsed)

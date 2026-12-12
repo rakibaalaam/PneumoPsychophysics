@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Leakage audit: evaluation images whose high-pass 64$\times$64 thumbnail correlates $\geq$ 0.98 with any training image (excluded from evaluation when EXCLUDE\_NEAR\_DUPLICATES=True).}
+\label{tab:T2_leakage_audit}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+cohort & n & near\_dup\_vs\_Kermany\_train & near\_dup\_vs\_RSNA\_train & median\_max\_r\_K & median\_max\_r\_R \\
+\midrule
+K\_test & 624 & 0 & 0 & 0.561 & 0.428 \\
+K\_val & 717 & 0 & 0 & 0.568 & 0.428 \\
+R\_ped & 847 & 0 & 0 & 0.354 & 0.466 \\
+R\_test & 2803 & 0 & 0 & 0.418 & 0.557 \\
+R\_test\_nn & 2278 & 0 & 0 & 0.415 & 0.531 \\
+R\_val & 1402 & 0 & 0 & 0.421 & 0.550 \\
+V\_test & 3838 & 0 & 0 & 0.463 & 0.521 \\
+V\_test\_nn & 1000 & 0 & 0 & 0.477 & 0.524 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,20 @@
+Reporting item,Where addressed
+Study design & aims stated; hypotheses pre-specified,Analysis header (H1–H6)
+"Data sources, inclusion/exclusion, population characteristics","Cells 5, 10 (Table 1)"
+Data partitions at patient level; independence of test sets,Cell 5; leakage audit cell 7 (Table 2)
+Reference standard / label definitions and their limitations,Data section; Table 11 (label-definition confounder)
+Preprocessing and anatomical segmentation (with QC),"Cells 6, 8"
+"Model architectures, initialisation, training details, hyper-parameters","Cells 1, 13, 14 (Table 5)"
+Handling of class imbalance,Cell 14 (class-weighted BCE)
+"Evaluation metrics with uncertainty (CI, multiple seeds)",Cells 22–23 (Tables 6–9)
+"Statistical comparison of models (DeLong, Friedman/Nemenyi, Holm)","Cells 23–24 (Table 6, Figure 8)"
+External validation on an independent population,"Crossed design (Tables 6, 9; Figures 6–7); third site VinDr-CXR (Table 18, Figure 22)"
+Validity of synthetic stimuli against real lesions,"Tables 19–20, Figure 23; S_contrast_anchors"
+Calibration and operating-point transfer,"Tables 8–9, Figure 9"
+Subgroup / fairness analysis,"Table 10, Figure 19"
+Failure analysis and shortcut assessment,"Tables 3, 11, 13; Figures 3, 14, 20"
+Explainability with quantitative validation,"Tables 16, S16b; Figures 17, 24 (chance, ceiling, Δ-CAM, causal)"
+Comparison with human performance,"Table 21, Figure 25 (published radiologist C–D data; Hotelling observer)"
+Computational cost / deployability,"Table 5, Figure 18"
+"Reproducibility: code, seeds, environment manifest, split files","reproducibility_manifest.json, cache/meta.csv"
+Use of AI assistance disclosed (JCCE policy: Methods section),Add a statement to the manuscript Methods

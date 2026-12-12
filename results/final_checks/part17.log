@@ -1,0 +1,14 @@
+done K
+done K
+done R
+done R
+done V
+done V
+T12 threshold and optimum mismatches: 0
+C-D shape mismatches: 0 of 48
+K-trained on K: C-D curve fitted for 1/8; max admissible PC, 0.35-wide consolidation: median 0.532; any focal size or morphology: max 0.576 (criterion 0.638)
+K-trained on R: C-D curve fitted for 1/8; max admissible PC, 0.35-wide consolidation: median 0.542; any focal size or morphology: max 0.623 (criterion 0.638)
+K-trained on V: C-D curve fitted for 6/8; max admissible PC, 0.35-wide consolidation: median 0.552; any focal size or morphology: max 0.642 (criterion 0.638)
+R-trained on K: C-D curve fitted for 8/8; max admissible PC, 0.35-wide consolidation: median 0.646; any focal size or morphology: max 0.850 (criterion 0.638)
+R-trained on R: C-D curve fitted for 8/8; max admissible PC, 0.35-wide consolidation: median 0.729; any focal size or morphology: max 0.942 (criterion 0.638)
+R-trained on V: C-D curve fitted for 8/8; max admissible PC, 0.35-wide consolidation: median 0.714; any focal size or morphology: max 0.938 (criterion 0.638)

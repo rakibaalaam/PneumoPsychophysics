@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Robustness check for Table 14: linear mixed model of the psychophysical sensitivity index with training population, background population, their interaction and architecture as fixed effects and a random intercept per trained run (REML; 96 observations, 48 runs). Reference levels: pediatric training, pediatric backgrounds and ConvNeXt-T. Intraclass correlation of the two observations of a run: 0.43; the standard errors therefore account for the pairing that the ANOVA ignores.}
+\label{tab:S_T14b_mixed_model}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Term & Estimate & SE & z & p \\
+\midrule
+Training population: adult & 0.070 & 0.005 & 14.400 & <0.001 \\
+Background: adult & 0.013 & 0.004 & 3.430 & <0.001 \\
+Architecture: DeiT-S & 0.001 & 0.008 & 0.060 & 0.956 \\
+Architecture: DenseNet-121 & -0.001 & 0.008 & -0.130 & 0.898 \\
+Architecture: DenseNet-121-CXR & 0.003 & 0.008 & 0.340 & 0.737 \\
+Architecture: EfficientNet-B0 & -0.024 & 0.008 & -2.920 & 0.004 \\
+Architecture: MobileNetV3-L & -0.033 & 0.008 & -3.990 & <0.001 \\
+Architecture: ResNet-50 & -0.029 & 0.008 & -3.500 & <0.001 \\
+Architecture: Swin-T & -0.008 & 0.008 & -0.930 & 0.354 \\
+Training $\times$ background (adult $\times$ adult) & 0.076 & 0.005 & 14.820 & <0.001 \\
+Variance: run random intercept & 0.000 & nan & nan &  \\
+Variance: residual & 0.000 & nan & nan &  \\
+\bottomrule
+\end{tabular}}
+\end{table}

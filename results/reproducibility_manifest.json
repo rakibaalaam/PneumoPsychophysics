@@ -1,0 +1,99 @@
+{
+  "profile": "full",
+  "cfg": {
+    "SEEDS": [
+      0,
+      1,
+      2
+    ],
+    "MAX_EPOCHS": 20,
+    "MIN_EPOCHS": 6,
+    "PATIENCE": 5,
+    "BATCH": 32,
+    "N_BOOT": 2000,
+    "PSY_N_BG": 200,
+    "CAM_N": 300,
+    "V_MAX_NORMAL": 3000,
+    "V_MAX_NN": 1000,
+    "PSY_N_BG_V": 100,
+    "REAL_N": 300,
+    "SMOKE": false
+  },
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch": "2.14.1+cpu",
+  "timm": "1.0.31",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "cuda": null,
+  "gpu": null,
+  "archs": {
+    "resnet50": "resnet50.a1_in1k",
+    "densenet121": "densenet121.tv_in1k",
+    "densenet_cxr": "densenet121-res224-chex",
+    "effnet_b0": "efficientnet_b0.ra_in1k",
+    "mobilenet_v3": "mobilenetv3_large_100.ra_in1k",
+    "convnext_t": "convnext_tiny.fb_in1k",
+    "deit_s": "deit_small_patch16_224.fb_in1k",
+    "swin_t": "swin_tiny_patch4_window7_224.ms_in1k"
+  },
+  "aug": {
+    "rot_deg": 10.0,
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "translate": 0.05,
+    "brightness": 0.08,
+    "contrast": [
+      0.9,
+      1.1
+    ],
+    "gamma": [
+      0.8,
+      1.25
+    ]
+  },
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "psy": {
+    "sizes": [
+      0.15,
+      0.25,
+      0.35,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "contrasts": [
+      0.03,
+      0.05,
+      0.08,
+      0.12,
+      0.18,
+      0.27,
+      0.4,
+      0.55,
+      0.75
+    ],
+    "morphs": [
+      "consolidation",
+      "interstitial"
+    ],
+    "zones": [
+      "R-upper",
+      "R-middle",
+      "R-lower",
+      "L-upper",
+      "L-middle",
+      "L-lower",
+      "Retrocardiac"
+    ]
+  },
+  "third_dataset": "VinDr-CXR (Kaggle VinBigData)",
+  "real_lesion_k": [
+    0.5,
+    1.0,
+    2.0
+  ]
+}

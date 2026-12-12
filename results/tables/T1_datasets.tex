@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Cohorts, splits and characteristics. Kermany ages are reported by the source as 1–5 years (*). Evaluation cohorts exclude near-duplicates of training images. VinDr-CXR (two hospitals in Hanoi, Vietnam) is a test-only third site: normals are a random sample of images that all readers called 'no finding'; age and sex are not distributed with the resized images.}
+\label{tab:T1_datasets}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Cohort & Description & N & Positive & Negative & Prevalence & Age & Female & AP\_view \\
+\midrule
+K\_train & Kermany training (patient-level split) & 4515 & 3367 & 1148 & 0.746 & 1–5 y* & n/a & n/a \\
+K\_val & Kermany validation (early stopping, threshold, temperature) & 717 & 516 & 201 & 0.720 & 1–5 y* & n/a & n/a \\
+K\_test & Kermany official test (pediatric test set) & 624 & 390 & 234 & 0.625 & 1–5 y* & n/a & n/a \\
+R\_train & RSNA adult training, size-matched to K\_train & 4515 & 1813 & 2702 & 0.402 & 48 (35–58) & 0.44 & 0.42 \\
+R\_val & RSNA adult validation & 1402 & 563 & 839 & 0.402 & 49 (36–58) & 0.42 & 0.40 \\
+R\_test & RSNA adult test (Normal vs lung opacity) & 2803 & 1126 & 1677 & 0.402 & 48 (35–58) & 0.42 & 0.41 \\
+R\_test\_nn & RSNA adult 'no opacity / not normal' (confounder) & 2278 & 0 & 2278 & 0.000 & 52 (39–61) & 0.44 & 0.50 \\
+R\_ped & RSNA pediatric (<18 y): site shift without age shift & 847 & 385 & 462 & 0.455 & 13 (9–15) & 0.40 & 0.54 \\
+V\_test & VinDr-CXR adult third site (normal vs opacity, $\geq$ 2 of 3 readers) & 3838 & 838 & 3000 & 0.218 & adult (n/a) & n/a & n/a \\
+V\_test\_nn & VinDr-CXR other abnormality, no opacity (confounder) & 1000 & 0 & 1000 & 0.000 & adult (n/a) & n/a & n/a \\
+\bottomrule
+\end{tabular}}
+\end{table}

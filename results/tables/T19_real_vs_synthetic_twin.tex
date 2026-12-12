@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Stimulus equivalence: unpaired 2AFC proportion correct for real radiologist-boxed opacities (RSNA and VinDr test positives; n = 600 lesions) transplanted into the psychophysics backgrounds at the homologous position (real: excess density over the median normal anatomy of 20 reference radiographs at the homologous position), versus (sham) the identical extraction applied to a held-out normal radiograph, and (twin) a synthetic consolidation inscribed in the same box with the same net integrated density, stacked on the sham map. All three are shown at the measured density ($\times$1) and at half and double density. Values are medians over the trained models (one value per run). 'Real opacity > sham map': paired probability that the transplanted real map scores higher than the sham map in the same background. $\Delta$ and its bootstrap CI over runs; CCC: Lin's concordance of real and twin PC across runs and densities. Pooled over everything, CCC = 0.96 and Spearman $\rho$ = 0.98 [0.97, 0.98]. Real and twin both above the sham control and ranking the models alike means that the synthetic stimuli probe the sensitivity that real opacities engage; a positive $\Delta$ means the synthetic probe is conservative (a real opacity is detected at least as well as a smooth consolidation of the same net density).}
+\label{tab:T19_real_vs_synthetic_twin}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Training population & Backgrounds & PC real / twin / sham, $\times$0.5 & PC real / twin / sham, $\times$1 & PC real / twin / sham, $\times$2 & Real opacity > sham map (paired, $\times$1) & $\Delta$ PC (real - twin) [95\% CI] & CCC (real, twin) & Spearman $\rho$ (real, twin) across models & Wilcoxon p \\
+\midrule
+Pediatric (Kermany) & Pediatric backgrounds & 0.52 / 0.51 / 0.50 & 0.53 / 0.52 / 0.51 & 0.55 / 0.55 / 0.52 & 0.63 & 0.004 [0.003, 0.006] & 0.92 & 0.95 & <0.001 \\
+Pediatric (Kermany) & Adult backgrounds (RSNA) & 0.51 / 0.51 / 0.51 & 0.53 / 0.53 / 0.51 & 0.56 / 0.56 / 0.53 & 0.61 & 0.005 [0.003, 0.007] & 0.92 & 0.96 & <0.001 \\
+Pediatric (Kermany) & Adult backgrounds (VinDr) & 0.51 / 0.51 / 0.51 & 0.54 / 0.53 / 0.51 & 0.58 / 0.56 / 0.53 & 0.63 & 0.009 [0.007, 0.010] & 0.93 & 0.98 & <0.001 \\
+Adult (RSNA) & Pediatric backgrounds & 0.55 / 0.53 / 0.51 & 0.60 / 0.58 / 0.53 & 0.67 / 0.67 / 0.58 & 0.75 & 0.011 [0.007, 0.015] & 0.93 & 0.96 & <0.001 \\
+Adult (RSNA) & Adult backgrounds (RSNA) & 0.58 / 0.56 / 0.53 & 0.67 / 0.64 / 0.56 & 0.76 / 0.76 / 0.64 & 0.78 & 0.024 [0.019, 0.029] & 0.93 & 0.98 & <0.001 \\
+Adult (RSNA) & Adult backgrounds (VinDr) & 0.57 / 0.55 / 0.52 & 0.66 / 0.62 / 0.55 & 0.75 / 0.73 / 0.61 & 0.75 & 0.025 [0.021, 0.029] & 0.92 & 0.98 & <0.001 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,14 @@
+# Versions recorded in results/reproducibility_manifest.json; Colab supplies torch/torchvision with CUDA.
+torch>=2.3
+torchvision
+timm==1.0.31
+torchxrayvision
+numpy==2.2.6
+pandas==2.3.3
+scipy
+scikit-learn
+statsmodels
+matplotlib
+pillow
+pydicom
+kaggle

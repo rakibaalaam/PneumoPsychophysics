@@ -1,0 +1,13 @@
+Term,Estimate,SE,z,p
+Training population: adult,0.0695,0.0048,14.4,<0.001
+Background: adult,0.0125,0.0036,3.43,<0.001
+Architecture: DeiT-S,0.0005,0.0082,0.06,0.956
+Architecture: DenseNet-121,-0.001,0.0082,-0.13,0.898
+Architecture: DenseNet-121-CXR,0.0027,0.0082,0.34,0.737
+Architecture: EfficientNet-B0,-0.0238,0.0082,-2.92,0.004
+Architecture: MobileNetV3-L,-0.0326,0.0082,-3.99,<0.001
+Architecture: ResNet-50,-0.0286,0.0082,-3.5,<0.001
+Architecture: Swin-T,-0.0076,0.0082,-0.93,0.354
+Training × background (adult × adult),0.0762,0.0051,14.82,<0.001
+Variance: run random intercept,0.000121,,,
+Variance: residual,0.000159,,,

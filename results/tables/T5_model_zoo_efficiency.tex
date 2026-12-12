@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Model zoo and computational cost at 224$\times$224 input (single-channel). Latency: median of 30 single-image forward passes on 2 CPU threads (edge proxy).}
+\label{tab:T5_model_zoo_efficiency}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Architecture & Family & Pretraining & Params (M) & GFLOPs & Size (MB) & CPU latency (ms, 2 threads) & GPU throughput (img/s, T4 AMP) \\
+\midrule
+ResNet-50 & CNN & ImageNet-1k & 23.504 & 8.017 & 94.015 & 125.235 & 898.216 \\
+DenseNet-121 & CNN & ImageNet-1k & 6.949 & 5.509 & 27.794 & 121.838 & 712.965 \\
+DenseNet-121-CXR & CNN (CXR-pretrained) & CheXpert (TorchXRayVision) & 6.949 & 5.509 & 27.794 & 112.618 & 714.245 \\
+EfficientNet-B0 & Lightweight CNN & ImageNet-1k & 4.008 & 0.755 & 16.033 & 41.948 & 1536.223 \\
+MobileNetV3-L & Lightweight CNN & ImageNet-1k & 4.203 & 0.423 & 16.812 & 29.844 & 2656.795 \\
+ConvNeXt-T & Modern CNN & ImageNet-1k & 27.818 & 8.890 & 111.271 & 120.284 & 649.497 \\
+DeiT-S & ViT & ImageNet-1k & 21.469 & 8.405 & 85.878 & 103.804 & 1104.687 \\
+Swin-T & Hierarchical ViT & ImageNet-1k & 27.517 & 8.960 & 110.068 & 154.760 & 457.049 \\
+\bottomrule
+\end{tabular}}
+\end{table}

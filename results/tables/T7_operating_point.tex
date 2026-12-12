@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Operating-point metrics at the Youden threshold fixed on the source validation set (mean $\pm$ SD over seeds).}
+\label{tab:T7_operating_point}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Training population & Architecture & Sens (in-domain) & Spec (in-domain) & F1 (in-domain) & MCC (in-domain) & Sens (external) & Spec (external) & F1 (external) & MCC (external) \\
+\midrule
+Pediatric (Kermany) & ResNet-50 & 0.97 $\pm$ 0.04 & 0.73 $\pm$ 0.05 & 0.91 $\pm$ 0.01 & 0.75 $\pm$ 0.03 & 0.95 $\pm$ 0.04 & 0.45 $\pm$ 0.38 & 0.70 $\pm$ 0.11 & 0.41 $\pm$ 0.30 \\
+Pediatric (Kermany) & DenseNet-121 & 1.00 $\pm$ 0.00 & 0.57 $\pm$ 0.03 & 0.88 $\pm$ 0.01 & 0.67 $\pm$ 0.02 & 0.91 $\pm$ 0.05 & 0.75 $\pm$ 0.12 & 0.80 $\pm$ 0.04 & 0.66 $\pm$ 0.07 \\
+Pediatric (Kermany) & DenseNet-121-CXR & 0.99 $\pm$ 0.01 & 0.73 $\pm$ 0.04 & 0.92 $\pm$ 0.01 & 0.78 $\pm$ 0.02 & 0.91 $\pm$ 0.04 & 0.74 $\pm$ 0.06 & 0.79 $\pm$ 0.01 & 0.64 $\pm$ 0.02 \\
+Pediatric (Kermany) & EfficientNet-B0 & 0.99 $\pm$ 0.01 & 0.65 $\pm$ 0.13 & 0.90 $\pm$ 0.03 & 0.72 $\pm$ 0.09 & 0.92 $\pm$ 0.02 & 0.66 $\pm$ 0.07 & 0.75 $\pm$ 0.02 & 0.57 $\pm$ 0.04 \\
+Pediatric (Kermany) & MobileNetV3-L & 1.00 $\pm$ 0.00 & 0.69 $\pm$ 0.02 & 0.91 $\pm$ 0.00 & 0.76 $\pm$ 0.01 & 0.88 $\pm$ 0.04 & 0.75 $\pm$ 0.12 & 0.79 $\pm$ 0.04 & 0.63 $\pm$ 0.07 \\
+Pediatric (Kermany) & ConvNeXt-T & 1.00 $\pm$ 0.00 & 0.61 $\pm$ 0.10 & 0.89 $\pm$ 0.02 & 0.69 $\pm$ 0.07 & 0.93 $\pm$ 0.02 & 0.70 $\pm$ 0.08 & 0.79 $\pm$ 0.03 & 0.63 $\pm$ 0.06 \\
+Pediatric (Kermany) & DeiT-S & 1.00 $\pm$ 0.00 & 0.56 $\pm$ 0.03 & 0.88 $\pm$ 0.01 & 0.66 $\pm$ 0.02 & 0.91 $\pm$ 0.03 & 0.73 $\pm$ 0.08 & 0.79 $\pm$ 0.03 & 0.64 $\pm$ 0.05 \\
+Pediatric (Kermany) & Swin-T & 1.00 $\pm$ 0.00 & 0.64 $\pm$ 0.03 & 0.90 $\pm$ 0.01 & 0.72 $\pm$ 0.02 & 0.88 $\pm$ 0.08 & 0.80 $\pm$ 0.07 & 0.81 $\pm$ 0.01 & 0.67 $\pm$ 0.01 \\
+Adult (RSNA) & ResNet-50 & 0.91 $\pm$ 0.01 & 0.97 $\pm$ 0.01 & 0.93 $\pm$ 0.00 & 0.89 $\pm$ 0.00 & 0.57 $\pm$ 0.03 & 0.96 $\pm$ 0.02 & 0.72 $\pm$ 0.02 & 0.53 $\pm$ 0.02 \\
+Adult (RSNA) & DenseNet-121 & 0.94 $\pm$ 0.01 & 0.94 $\pm$ 0.02 & 0.93 $\pm$ 0.01 & 0.88 $\pm$ 0.01 & 0.93 $\pm$ 0.05 & 0.66 $\pm$ 0.02 & 0.87 $\pm$ 0.02 & 0.63 $\pm$ 0.06 \\
+Adult (RSNA) & DenseNet-121-CXR & 0.93 $\pm$ 0.01 & 0.95 $\pm$ 0.02 & 0.93 $\pm$ 0.01 & 0.88 $\pm$ 0.01 & 0.99 $\pm$ 0.01 & 0.41 $\pm$ 0.07 & 0.85 $\pm$ 0.01 & 0.53 $\pm$ 0.05 \\
+Adult (RSNA) & EfficientNet-B0 & 0.92 $\pm$ 0.01 & 0.95 $\pm$ 0.01 & 0.92 $\pm$ 0.00 & 0.86 $\pm$ 0.00 & 0.76 $\pm$ 0.07 & 0.83 $\pm$ 0.08 & 0.82 $\pm$ 0.03 & 0.58 $\pm$ 0.05 \\
+Adult (RSNA) & MobileNetV3-L & 0.92 $\pm$ 0.02 & 0.93 $\pm$ 0.02 & 0.91 $\pm$ 0.01 & 0.85 $\pm$ 0.01 & 0.74 $\pm$ 0.10 & 0.77 $\pm$ 0.02 & 0.78 $\pm$ 0.06 & 0.50 $\pm$ 0.08 \\
+Adult (RSNA) & ConvNeXt-T & 0.92 $\pm$ 0.01 & 0.97 $\pm$ 0.01 & 0.94 $\pm$ 0.00 & 0.90 $\pm$ 0.01 & 0.69 $\pm$ 0.14 & 0.95 $\pm$ 0.03 & 0.79 $\pm$ 0.08 & 0.62 $\pm$ 0.10 \\
+Adult (RSNA) & DeiT-S & 0.92 $\pm$ 0.01 & 0.97 $\pm$ 0.01 & 0.93 $\pm$ 0.00 & 0.89 $\pm$ 0.01 & 0.91 $\pm$ 0.00 & 0.73 $\pm$ 0.07 & 0.88 $\pm$ 0.02 & 0.65 $\pm$ 0.06 \\
+Adult (RSNA) & Swin-T & 0.92 $\pm$ 0.01 & 0.96 $\pm$ 0.02 & 0.93 $\pm$ 0.01 & 0.88 $\pm$ 0.01 & 0.86 $\pm$ 0.06 & 0.79 $\pm$ 0.13 & 0.86 $\pm$ 0.01 & 0.65 $\pm$ 0.04 \\
+\bottomrule
+\end{tabular}}
+\end{table}

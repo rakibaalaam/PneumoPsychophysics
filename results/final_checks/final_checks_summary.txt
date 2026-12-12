@@ -1,0 +1,66 @@
+Aspect ratio (width/height) Kermany (all): n=5856, median 1.416 [IQR 1.262, 1.586; 5-95% 1.099-1.866], within 5% of square 0.02, distorted by >20% 0.84
+Aspect ratio (width/height) RSNA (all): n=11845, median 1.000 [IQR 1.000, 1.000; 5-95% 1.000-1.000], within 5% of square 1.00, distorted by >20% 0.00
+Aspect ratio (width/height) VinDr-CXR external: n=4838, median 0.831 [IQR 0.821, 0.940; 5-95% 0.800-1.001], within 5% of square 0.21, distorted by >20% 0.52
+VinDr PSI: 96 focal conditions x 100 backgrounds
+PSI recomputed from per-stimulus scores matches the released per-run PSI (max |diff| = 3.33e-16)
+[K-trained] full 100 backgrounds: rho runs 0.36, rho means 0.57, regret 0.036
+   n=10: rho runs 0.26 [-0.06, 0.53]; rank agreement of configuration PSI with n=100 0.74 [0.14, 0.95]; same top configuration 0.22; regret median 0.043, 95th pct 0.095, share zero 0.20; mean |PSI_n - PSI_100| 0.025
+   n=25: rho runs 0.31 [0.12, 0.48]; rank agreement of configuration PSI with n=100 0.86 [0.64, 0.98]; same top configuration 0.39; regret median 0.036, 95th pct 0.095, share zero 0.20; mean |PSI_n - PSI_100| 0.009
+   n=50: rho runs 0.33 [0.21, 0.44]; rank agreement of configuration PSI with n=100 0.90 [0.76, 0.98]; same top configuration 0.70; regret median 0.036, 95th pct 0.095, share zero 0.11; mean |PSI_n - PSI_100| 0.004
+   n=75: rho runs 0.34 [0.27, 0.40]; rank agreement of configuration PSI with n=100 0.90 [0.81, 0.98]; same top configuration 0.95; regret median 0.036, 95th pct 0.036, share zero 0.02; mean |PSI_n - PSI_100| 0.002
+[R-trained] full 100 backgrounds: rho runs 0.74, rho means 0.83, regret 0.000
+   n=10: rho runs 0.58 [0.17, 0.80]; rank agreement of configuration PSI with n=100 0.79 [0.45, 0.98]; same top configuration 0.37; regret median 0.018, 95th pct 0.052, share zero 0.37; mean |PSI_n - PSI_100| 0.036
+   n=25: rho runs 0.69 [0.43, 0.84]; rank agreement of configuration PSI with n=100 0.90 [0.74, 1.00]; same top configuration 0.62; regret median 0.000, 95th pct 0.018, share zero 0.62; mean |PSI_n - PSI_100| 0.015
+   n=50: rho runs 0.73 [0.63, 0.82]; rank agreement of configuration PSI with n=100 0.98 [0.88, 1.00]; same top configuration 0.84; regret median 0.000, 95th pct 0.016, share zero 0.84; mean |PSI_n - PSI_100| 0.008
+   n=75: rho runs 0.75 [0.69, 0.80]; rank agreement of configuration PSI with n=100 0.98 [0.95, 1.00]; same top configuration 0.98; regret median 0.000, 95th pct 0.000, share zero 0.98; mean |PSI_n - PSI_100| 0.004
+Real lesions: 600 ({'R': 300, 'V': 300}) from {'R': 229, 'V': 239} radiographs; lesions per radiograph max 3; above the 95th percentile of the noise floor {'R': 0.34, 'V': 0.4}
+Real-opacity PC recomputed per lesion matches the released values (max |diff| = 0.00e+00)
+all lesions (n=600) train=K bg=all: CCC 0.93 [0.90, 0.95], real-twin +0.006 [+0.004, +0.008], LoA -0.009 to +0.021, rho 0.96
+all lesions (n=600) train=R bg=all: CCC 0.94 [0.91, 0.95], real-twin +0.020 [+0.014, +0.026], LoA -0.020 to +0.060, rho 0.97
+all lesions (n=600) train=all bg=K: CCC 0.96 [0.94, 0.97], real-twin +0.008 [+0.004, +0.011], LoA -0.020 to +0.036, rho 0.96
+all lesions (n=600) train=all bg=R: CCC 0.97 [0.95, 0.98], real-twin +0.015 [+0.010, +0.019], LoA -0.021 to +0.050, rho 0.98
+all lesions (n=600) train=all bg=V: CCC 0.96 [0.93, 0.97], real-twin +0.017 [+0.012, +0.022], LoA -0.015 to +0.049, rho 0.99
+all lesions (n=600) train=all bg=all: CCC 0.96 [0.95, 0.97], real-twin +0.013 [+0.009, +0.017], LoA -0.020 to +0.046, rho 0.98
+above noise floor (95th pct) (n=222) train=K bg=all: CCC 0.90 [0.86, 0.94], real-twin -0.001 [-0.005, +0.002], LoA -0.038 to +0.035, rho 0.90
+above noise floor (95th pct) (n=222) train=R bg=all: CCC 0.91 [0.89, 0.93], real-twin +0.001 [-0.009, +0.010], LoA -0.082 to +0.085, rho 0.93
+above noise floor (95th pct) (n=222) train=all bg=K: CCC 0.93 [0.90, 0.95], real-twin -0.004 [-0.011, +0.001], LoA -0.071 to +0.063, rho 0.92
+above noise floor (95th pct) (n=222) train=all bg=R: CCC 0.96 [0.95, 0.97], real-twin -0.001 [-0.008, +0.006], LoA -0.065 to +0.063, rho 0.96
+above noise floor (95th pct) (n=222) train=all bg=V: CCC 0.96 [0.94, 0.97], real-twin +0.005 [-0.003, +0.013], LoA -0.056 to +0.067, rho 0.97
+above noise floor (95th pct) (n=222) train=all bg=all: CCC 0.96 [0.94, 0.96], real-twin +0.000 [-0.007, +0.005], LoA -0.064 to +0.065, rho 0.95
+at or below noise floor (n=378) train=K bg=all: CCC 0.84 [0.81, 0.93], real-twin +0.010 [+0.008, +0.013], LoA -0.003 to +0.024, rho 0.96
+at or below noise floor (n=378) train=R bg=all: CCC 0.88 [0.83, 0.92], real-twin +0.031 [+0.023, +0.038], LoA -0.003 to +0.064, rho 0.97
+at or below noise floor (n=378) train=all bg=K: CCC 0.90 [0.84, 0.94], real-twin +0.014 [+0.010, +0.019], LoA -0.006 to +0.035, rho 0.97
+at or below noise floor (n=378) train=all bg=R: CCC 0.92 [0.88, 0.95], real-twin +0.024 [+0.018, +0.030], LoA -0.014 to +0.061, rho 0.98
+at or below noise floor (n=378) train=all bg=V: CCC 0.89 [0.83, 0.94], real-twin +0.024 [+0.018, +0.029], LoA -0.010 to +0.058, rho 0.98
+at or below noise floor (n=378) train=all bg=all: CCC 0.91 [0.88, 0.94], real-twin +0.021 [+0.016, +0.025], LoA -0.012 to +0.053, rho 0.97
+  all lesions K/K: CCC 0.92 [0.88, 0.95]
+  all lesions K/R: CCC 0.92 [0.89, 0.95]
+  all lesions K/V: CCC 0.93 [0.89, 0.95]
+  all lesions R/K: CCC 0.93 [0.91, 0.95]
+  all lesions R/R: CCC 0.93 [0.90, 0.95]
+  all lesions R/V: CCC 0.92 [0.88, 0.94]
+Regret [K] PSI: 0.036; configuration bootstrap 95% interval 0.000 to 0.036, zero in 0.34 of resamples
+Regret [K] In-domain AUC: 0.095; configuration bootstrap 95% interval 0.000 to 0.095, zero in 0.09 of resamples
+Regret [K] FPR on normals (low is good): 0.000; configuration bootstrap 95% interval 0.000 to 0.000, zero in 1.00 of resamples
+Regret [K] Random choice: 0.059; configuration bootstrap 95% interval 0.025 to 0.075, zero in 0.00 of resamples
+Regret [R] PSI: 0.000; configuration bootstrap 95% interval 0.000 to 0.000, zero in 0.94 of resamples
+Regret [R] In-domain AUC: 0.016; configuration bootstrap 95% interval 0.000 to 0.052, zero in 0.35 of resamples
+Regret [R] FPR on normals (low is good): 0.000; configuration bootstrap 95% interval 0.000 to 0.011, zero in 0.70 of resamples
+Regret [R] Random choice: 0.026; configuration bootstrap 95% interval 0.007 to 0.033, zero in 0.00 of resamples
+ANOVA Kermany + RSNA backgrounds (primary): n=96, residual df=85; C(train): F=1031.0, share SS 0.67; C(bg): F=227.9, share SS 0.15; C(arch): F=9.5, share SS 0.04; C(train):C(bg): F=129.4, share SS 0.08
+ANOVA all three background cohorts: n=144, residual df=131; C(train): F=1851.4, share SS 0.72; C(bg): F=165.9, share SS 0.13; C(arch): F=14.0, share SS 0.04; C(train):C(bg): F=81.9, share SS 0.06
+Mixed model (configuration random intercept; run variance component): Intercept +0.024 [+0.015, +0.032]; C(train)[T.R] +0.069 [+0.058, +0.081]; C(bg)[T.R] +0.012 [+0.005, +0.020]; C(train)[T.R]:C(bg)[T.R] +0.076 [+0.066, +0.086]
+Elongation [K-trained, K backgrounds]: PSI round 0.025 vs elongated 0.019 (median over runs; aspect split at 0.83); Spearman round vs elongated over runs 0.90
+Elongation [K-trained, R backgrounds]: PSI round 0.038 vs elongated 0.033 (median over runs; aspect split at 0.83); Spearman round vs elongated over runs 0.85
+Elongation [K-trained, V backgrounds]: PSI round 0.045 vs elongated 0.044 (median over runs; aspect split at 0.82); Spearman round vs elongated over runs 0.85
+Elongation [R-trained, K backgrounds]: PSI round 0.100 vs elongated 0.074 (median over runs; aspect split at 0.83); Spearman round vs elongated over runs 0.97
+Elongation [R-trained, R backgrounds]: PSI round 0.197 vs elongated 0.183 (median over runs; aspect split at 0.83); Spearman round vs elongated over runs 0.97
+Elongation [R-trained, V backgrounds]: PSI round 0.197 vs elongated 0.186 (median over runs; aspect split at 0.82); Spearman round vs elongated over runs 0.96
+RQ2 [K-trained] rho(PSI, VinDr AUC): all 0.36, round half 0.29, elongated half 0.42
+RQ2 [R-trained] rho(PSI, VinDr AUC): all 0.74, round half 0.72, elongated half 0.79
+Configuration PSI [K-trained, K bg]: CI half-width median 0.003, range of PSI 0.016-0.037
+Configuration PSI [K-trained, R bg]: CI half-width median 0.004, range of PSI 0.023-0.052
+Configuration PSI [K-trained, V bg]: CI half-width median 0.006, range of PSI 0.029-0.055
+Configuration PSI [R-trained, K bg]: CI half-width median 0.008, range of PSI 0.067-0.122
+Configuration PSI [R-trained, R bg]: CI half-width median 0.013, range of PSI 0.131-0.221
+Configuration PSI [R-trained, V bg]: CI half-width median 0.016, range of PSI 0.140-0.222

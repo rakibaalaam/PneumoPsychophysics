@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Grad-CAM localisation with its controls (mean over seeds; architecture: Grad-CAM grid in parentheses). RSNA boxes: radiologist-annotated adult opacities (n = 300 positives, the same images as the removal counterfactual of Table 20). Hit: CAM maximum inside the target, with the chance rate of a random point (target area fraction) in brackets. Lift: CAM energy fraction $\div$ area fraction (1 = chance), with the resolution ceiling in brackets: the lift of an oracle map equal to the target, pooled to the model's CAM grid and upsampled like a CAM, i.e. the best any CAM of that architecture can achieve. Share of achievable lift: (lift - 1) $\div$ (ceiling - 1). Energy in lungs: CAM energy inside the segmented lung fields. $\rho$: per-image Spearman correlation between the CAM energy in the box and how much digitally removing the boxed opacity lowers the score (beyond sham removal), a causal check of the explanation. Synthetic: supra-threshold consolidations on adult backgrounds with exact support (size 0.5, c = 0.4). $\Delta$-CAM: CAM(lesion image) - CAM(the same radiograph without the lesion), positive part; responders / non-responders: upper / lower tercile of the score change $\Delta$S caused by the lesion within each model. Degenerate CAMs (zero everywhere after ReLU) are excluded from hit and lift.}
+\label{tab:T16_gradcam_localisation}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+Training population & Architecture & RSNA boxes: hit [chance] & RSNA boxes: lift [ceiling] & RSNA: share of achievable lift & RSNA: CAM energy in lungs & RSNA: $\rho$(CAM box energy, removal $\Delta$score) & Synthetic: lift [ceiling] & Synthetic $\Delta$-CAM lift: responders / non-responders & Degenerate CAM, RSNA (\%) \\
+\midrule
+Pediatric (Kermany) & ResNet-50 (7$\times$7) & 0.32 [0.12] & 1.85 [7.65] & 0.13 $\pm$ 0.04 & 0.46 $\pm$ 0.06 & 0.08 $\pm$ 0.07 & 1.47 [17.37] & 3.03 / 1.01 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & DenseNet-121 (7$\times$7) & 0.29 [0.12] & 1.56 [7.65] & 0.08 $\pm$ 0.01 & 0.37 $\pm$ 0.01 & 0.07 $\pm$ 0.10 & 1.04 [17.37] & 1.73 / 1.37 & 1.1 $\pm$ 0.8 \\
+Pediatric (Kermany) & DenseNet-121-CXR (7$\times$7) & 0.51 [0.12] & 2.69 [7.65] & 0.25 $\pm$ 0.01 & 0.61 $\pm$ 0.03 & 0.23 $\pm$ 0.08 & 1.98 [17.37] & 5.61 / 1.25 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & EfficientNet-B0 (7$\times$7) & 0.02 [0.12] & 0.69 [7.65] & -0.05 $\pm$ 0.02 & 0.20 $\pm$ 0.04 & 0.23 $\pm$ 0.14 & 0.78 [17.37] & 3.00 / 1.57 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & MobileNetV3-L (7$\times$7) & 0.09 [0.12] & 1.05 [7.65] & 0.01 $\pm$ 0.03 & 0.27 $\pm$ 0.04 & 0.20 $\pm$ 0.10 & 1.85 [17.37] & 7.75 / 2.74 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & ConvNeXt-T (7$\times$7) & 0.44 [0.12] & 2.19 [7.65] & 0.18 $\pm$ 0.02 & 0.54 $\pm$ 0.02 & -0.01 $\pm$ 0.11 & 1.50 [17.37] & 4.36 / 2.32 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & DeiT-S (14$\times$14) & 0.12 [0.12] & 1.03 [11.27] & 0.00 $\pm$ 0.02 & 0.28 $\pm$ 0.08 & 0.07 $\pm$ 0.08 & 1.41 [31.62] & 5.68 / 4.76 & 0.0 $\pm$ 0.0 \\
+Pediatric (Kermany) & Swin-T (7$\times$7) & 0.41 [0.12] & 1.74 [7.65] & 0.11 $\pm$ 0.02 & 0.44 $\pm$ 0.07 & -0.03 $\pm$ 0.08 & 2.09 [17.37] & 3.86 / 1.71 & 1.3 $\pm$ 2.0 \\
+Adult (RSNA) & ResNet-50 (7$\times$7) & 0.53 [0.12] & 2.91 [7.65] & 0.29 $\pm$ 0.06 & 0.59 $\pm$ 0.04 & 0.11 $\pm$ 0.12 & 4.15 [17.37] & 8.34 / 3.28 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & DenseNet-121 (7$\times$7) & 0.45 [0.12] & 1.97 [7.65] & 0.15 $\pm$ 0.02 & 0.40 $\pm$ 0.02 & 0.21 $\pm$ 0.03 & 2.87 [17.37] & 4.96 / 0.81 & 0.1 $\pm$ 0.2 \\
+Adult (RSNA) & DenseNet-121-CXR (7$\times$7) & 0.62 [0.12] & 2.83 [7.65] & 0.27 $\pm$ 0.01 & 0.57 $\pm$ 0.01 & 0.41 $\pm$ 0.02 & 2.08 [17.37] & 6.33 / 7.07 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & EfficientNet-B0 (7$\times$7) & 0.63 [0.12] & 2.56 [7.65] & 0.23 $\pm$ 0.02 & 0.49 $\pm$ 0.03 & 0.47 $\pm$ 0.06 & 4.23 [17.37] & 8.09 / 3.43 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & MobileNetV3-L (7$\times$7) & 0.64 [0.12] & 2.83 [7.65] & 0.27 $\pm$ 0.04 & 0.51 $\pm$ 0.03 & 0.34 $\pm$ 0.03 & 4.21 [17.37] & 13.30 / 6.38 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & ConvNeXt-T (7$\times$7) & 0.37 [0.12] & 2.12 [7.65] & 0.17 $\pm$ 0.08 & 0.40 $\pm$ 0.10 & 0.18 $\pm$ 0.09 & 5.47 [17.37] & 4.83 / 8.30 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & DeiT-S (14$\times$14) & 0.18 [0.12] & 0.97 [11.27] & -0.00 $\pm$ 0.03 & 0.22 $\pm$ 0.05 & 0.09 $\pm$ 0.05 & 3.59 [31.62] & 6.00 / 6.32 & 0.0 $\pm$ 0.0 \\
+Adult (RSNA) & Swin-T (7$\times$7) & 0.53 [0.12] & 2.19 [7.65] & 0.18 $\pm$ 0.04 & 0.48 $\pm$ 0.04 & 0.30 $\pm$ 0.02 & 6.60 [17.37] & 6.31 / 4.34 & 2.9 $\pm$ 0.8 \\
+\bottomrule
+\end{tabular}}
+\end{table}

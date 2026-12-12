@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Subgroup AUC on the adult RSNA test set (seed ensembles; mean and range across the eight architectures). AP (portable) radiographs are a known acquisition confounder.}
+\label{tab:T10_subgroups}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Subgroup & N & Prevalence & AUC, Pediatric (Kermany)-trained (external) mean [min–max] & AUC, Adult (RSNA)-trained (in-domain) mean [min–max] \\
+\midrule
+View: PA & 1640 & 0.164 & 0.842 [0.809–0.887] & 0.960 [0.945–0.970] \\
+View: AP & 1163 & 0.737 & 0.885 [0.822–0.928] & 0.983 [0.979–0.987] \\
+Sex: Female & 1187 & 0.360 & 0.920 [0.902–0.938] & 0.985 [0.982–0.988] \\
+Sex: Male & 1616 & 0.433 & 0.924 [0.899–0.945] & 0.981 [0.974–0.985] \\
+Age: 18–39 & 894 & 0.385 & 0.925 [0.900–0.944] & 0.983 [0.978–0.987] \\
+Age: 40–59 & 1282 & 0.388 & 0.922 [0.895–0.940] & 0.983 [0.978–0.985] \\
+Age: $\geq$60 & 627 & 0.455 & 0.921 [0.901–0.942] & 0.979 [0.974–0.986] \\
+\bottomrule
+\end{tabular}}
+\end{table}

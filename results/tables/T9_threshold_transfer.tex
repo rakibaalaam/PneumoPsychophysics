@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Threshold transfer across populations and the effect of re-selecting the threshold on n labelled local images (seed ensemble; 20 random draws per n).}
+\label{tab:T9_threshold_transfer}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Training population & Architecture & Sens/Spec @ source threshold & Sens/Spec @ target-optimal (oracle) & Sens @ source 95\%-sens point & Sens/Spec after local recalibration (n=50) & Sens/Spec after local recalibration (n=100) & Sens/Spec after local recalibration (n=200) \\
+\midrule
+Pediatric (Kermany) & ResNet-50 & 0.95 / 0.45 & 0.79 / 0.79 & 0.92 & 0.76 / 0.86 & 0.81 / 0.84 & 0.80 / 0.85 \\
+Pediatric (Kermany) & DenseNet-121 & 0.91 / 0.75 & 0.83 / 0.90 & 0.86 & 0.80 / 0.90 & 0.86 / 0.87 & 0.84 / 0.90 \\
+Pediatric (Kermany) & DenseNet-121-CXR & 0.91 / 0.74 & 0.87 / 0.83 & 0.88 & 0.81 / 0.85 & 0.87 / 0.82 & 0.87 / 0.82 \\
+Pediatric (Kermany) & EfficientNet-B0 & 0.92 / 0.66 & 0.82 / 0.83 & 0.88 & 0.79 / 0.84 & 0.82 / 0.82 & 0.80 / 0.85 \\
+Pediatric (Kermany) & MobileNetV3-L & 0.88 / 0.75 & 0.84 / 0.83 & 0.87 & 0.83 / 0.83 & 0.82 / 0.84 & 0.83 / 0.84 \\
+Pediatric (Kermany) & ConvNeXt-T & 0.93 / 0.70 & 0.85 / 0.87 & 0.89 & 0.83 / 0.87 & 0.85 / 0.87 & 0.86 / 0.88 \\
+Pediatric (Kermany) & DeiT-S & 0.91 / 0.73 & 0.84 / 0.87 & 0.83 & 0.82 / 0.90 & 0.85 / 0.88 & 0.84 / 0.88 \\
+Pediatric (Kermany) & Swin-T & 0.88 / 0.80 & 0.85 / 0.87 & 0.88 & 0.82 / 0.90 & 0.85 / 0.89 & 0.85 / 0.90 \\
+Adult (RSNA) & ResNet-50 & 0.57 / 0.96 & 0.78 / 0.87 & 0.87 & 0.78 / 0.86 & 0.83 / 0.81 & 0.78 / 0.88 \\
+Adult (RSNA) & DenseNet-121 & 0.93 / 0.66 & 0.84 / 0.84 & 0.95 & 0.81 / 0.84 & 0.85 / 0.80 & 0.81 / 0.86 \\
+Adult (RSNA) & DenseNet-121-CXR & 0.99 / 0.41 & 0.83 / 0.84 & 1.00 & 0.80 / 0.84 & 0.82 / 0.82 & 0.82 / 0.83 \\
+Adult (RSNA) & EfficientNet-B0 & 0.76 / 0.83 & 0.77 / 0.84 & 0.85 & 0.83 / 0.82 & 0.82 / 0.83 & 0.83 / 0.82 \\
+Adult (RSNA) & MobileNetV3-L & 0.74 / 0.77 & 0.80 / 0.74 & 0.87 & 0.78 / 0.80 & 0.80 / 0.78 & 0.81 / 0.78 \\
+Adult (RSNA) & ConvNeXt-T & 0.69 / 0.95 & 0.84 / 0.87 & 0.80 & 0.86 / 0.85 & 0.87 / 0.85 & 0.87 / 0.84 \\
+Adult (RSNA) & DeiT-S & 0.91 / 0.73 & 0.88 / 0.78 & 0.94 & 0.86 / 0.80 & 0.86 / 0.80 & 0.84 / 0.83 \\
+Adult (RSNA) & Swin-T & 0.86 / 0.79 & 0.87 / 0.81 & 0.92 & 0.81 / 0.87 & 0.84 / 0.86 & 0.83 / 0.86 \\
+\bottomrule
+\end{tabular}}
+\end{table}

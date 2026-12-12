@@ -1,0 +1,5 @@
+cohorts,groups
+K_train + K_train,20
+K_test + K_test,6
+K_val + K_val,2
+K_train + K_train + K_train,2

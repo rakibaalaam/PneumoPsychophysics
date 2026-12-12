@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Friedman test and average AUC ranks (1 = best).}
+\label{tab:S_friedman_ranks}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccccccc}
+\toprule
+Evaluation & Blocks & Friedman $\chi^2$ & p & Nemenyi CD & ResNet-50 & DenseNet-121 & DenseNet-121-CXR & EfficientNet-B0 & MobileNetV3-L & ConvNeXt-T & DeiT-S & Swin-T \\
+\midrule
+in-domain & 6 & 13.111 & 0.069 & 4.286 & 6.667 & 4.833 & 4.167 & 6.000 & 4.833 & 3.167 & 2.667 & 3.667 \\
+external & 6 & 20.444 & 0.005 & 4.286 & 5.833 & 2.833 & 4.333 & 6.667 & 6.833 & 2.833 & 3.667 & 3.000 \\
+third-site & 6 & 25.222 & <0.001 & 4.286 & 5.500 & 3.667 & 5.667 & 6.000 & 6.833 & 1.167 & 4.500 & 2.667 \\
+\bottomrule
+\end{tabular}}
+\end{table}

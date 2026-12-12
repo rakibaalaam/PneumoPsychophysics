@@ -1,0 +1,22 @@
+Anchor,Summary
+Real RSNA opacity: peak-equivalent contrast c_eq (primary),"median 0.136, IQR [0.035, 0.243], n = 300"
+  same estimator for a held-out normal radiograph (noise floor),"median 0.007, IQR [-0.076, 0.081], n = 300"
+  net box-averaged density Δ over normal anatomy,"median 0.100, IQR [0.025, 0.179], n = 300"
+  net density left after density-matched removal (0 by construction where Δ > 0),"median 0.000, IQR [0.000, 0.000], n = 300"
+  net density left after whole-box replacement (manipulation check),"median -0.000, IQR [-0.078, 0.081], n = 300"
+  share of lesions with Δ above the 95th percentile of the noise floor,0.34 (n = 300)
+"  box size (√(w·h) ÷ hemithorax width, an upper bound)","median 0.758, IQR [0.594, 0.966], n = 300"
+  peak contrast of the matched synthetic twins,"median 0.083, IQR [0.011, 0.174], n = 900"
+Real VinDr opacity: peak-equivalent contrast c_eq (primary),"median 0.165, IQR [0.056, 0.291], n = 300"
+  same estimator for a held-out normal radiograph (noise floor),"median -0.003, IQR [-0.111, 0.090], n = 300"
+  net box-averaged density Δ over normal anatomy,"median 0.122, IQR [0.041, 0.214], n = 300"
+  net density left after density-matched removal (0 by construction where Δ > 0),"median 0.000, IQR [0.000, 0.000], n = 300"
+  net density left after whole-box replacement (manipulation check),"median 0.019, IQR [-0.063, 0.102], n = 300"
+  share of lesions with Δ above the 95th percentile of the noise floor,0.40 (n = 300)
+"  box size (√(w·h) ÷ hemithorax width, an upper bound)","median 0.567, IQR [0.391, 0.801], n = 300"
+  peak contrast of the matched synthetic twins,"median 0.100, IQR [0.021, 0.206], n = 900"
+"Real RSNA opacity, contralateral reference (earlier estimate)","median 0.069, IQR [-0.038, 0.177], n = 1347"
+"Real RSNA opacity, adjacent ring (biased to 0)","median -0.024, IQR [-0.091, 0.047], n = 1772"
+"Heart-equivalent (airless lung), Pediatric (Kermany) normals","median 0.455, IQR [0.398, 0.506], n = 200"
+"Heart-equivalent (airless lung), Adult (RSNA) normals","median 0.521, IQR [0.459, 0.591], n = 200"
+"Heart-equivalent (airless lung), Adult (VinDr, Vietnam) normals","median 0.627, IQR [0.460, 0.732], n = 100"

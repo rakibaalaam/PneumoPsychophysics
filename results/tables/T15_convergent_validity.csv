@@ -1,0 +1,37 @@
+Target,Scope,Predictor,n runs,Spearman ρ [95% CI],p,Partial ρ | in-domain AUC,p (partial),"p (Holm, whole table)"
+Cross-population AUC (Kermany ↔ RSNA),Pooled,In-domain test AUC,48,"0.38 [0.11, 0.61]",0.008,–,–,0.176
+Cross-population AUC (Kermany ↔ RSNA),Pooled,Source validation AUC,48,"0.41 [0.13, 0.64]",0.004,0.56,<0.001,0.093
+Cross-population AUC (Kermany ↔ RSNA),Pooled,PSI on source-population normals,48,"0.05 [-0.23, 0.31]",0.742,-0.21,0.158,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pooled,PSI on target-population normals (normal radiographs only),48,"0.07 [-0.23, 0.33]",0.653,-0.18,0.233,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pooled,"Reliance on real RSNA opacities (removal, Table 20)",48,"-0.09 [-0.35, 0.20]",0.544,0.02,0.908,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pooled,Grad-CAM energy lift on RSNA boxes,48,"-0.23 [-0.47, 0.05]",0.121,-0.23,0.125,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,In-domain test AUC,24,"0.37 [-0.11, 0.75]",0.075,–,–,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,Source validation AUC,24,"0.64 [0.31, 0.83]",<0.001,0.61,0.002,0.019
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,PSI on source-population normals,24,"0.19 [-0.27, 0.60]",0.364,0.29,0.186,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,PSI on target-population normals (normal radiographs only),24,"0.36 [-0.08, 0.71]",0.085,0.41,0.050,1.000
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,"Reliance on real RSNA opacities (removal, Table 20)",24,"-0.46 [-0.78, -0.01]",0.024,-0.38,0.070,0.456
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany)-trained,Grad-CAM energy lift on RSNA boxes,24,"0.05 [-0.34, 0.43]",0.802,0.19,0.380,1.000
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,In-domain test AUC,24,"0.66 [0.34, 0.85]",<0.001,–,–,0.015
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,Source validation AUC,24,"0.55 [0.18, 0.79]",0.005,0.25,0.254,0.133
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,PSI on source-population normals,24,"0.52 [0.15, 0.78]",0.010,0.03,0.888,0.212
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,PSI on target-population normals (normal radiographs only),24,"0.45 [0.06, 0.74]",0.027,0.04,0.856,0.456
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,"Reliance on real RSNA opacities (removal, Table 20)",24,"-0.25 [-0.57, 0.17]",0.230,-0.47,0.023,1.000
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA)-trained,Grad-CAM energy lift on RSNA boxes,24,"-0.37 [-0.72, 0.08]",0.079,-0.09,0.691,1.000
+VinDr third-site AUC,Pooled,In-domain test AUC,48,"0.52 [0.26, 0.72]",<0.001,–,–,0.004
+VinDr third-site AUC,Pooled,Cross-population AUC (the other training site),48,"0.11 [-0.19, 0.39]",0.448,-0.11,0.464,1.000
+VinDr third-site AUC,Pooled,PSI on source-population normals,48,"0.83 [0.72, 0.89]",<0.001,0.76,<0.001,<0.001
+VinDr third-site AUC,Pooled,PSI on VinDr normals (normal radiographs only),48,"0.89 [0.78, 0.93]",<0.001,0.84,<0.001,<0.001
+VinDr third-site AUC,Pooled,"Reliance on real RSNA opacities (removal, Table 20)",48,"-0.70 [-0.81, -0.52]",<0.001,-0.68,<0.001,<0.001
+VinDr third-site AUC,Pooled,Grad-CAM energy lift on RSNA boxes,48,"0.42 [0.12, 0.67]",0.003,0.52,<0.001,0.078
+VinDr third-site AUC,Pediatric (Kermany)-trained,In-domain test AUC,24,"-0.01 [-0.49, 0.48]",0.949,–,–,1.000
+VinDr third-site AUC,Pediatric (Kermany)-trained,Cross-population AUC (the other training site),24,"0.46 [0.09, 0.71]",0.024,0.50,0.015,0.456
+VinDr third-site AUC,Pediatric (Kermany)-trained,PSI on source-population normals,24,"0.44 [0.08, 0.68]",0.033,0.44,0.035,0.521
+VinDr third-site AUC,Pediatric (Kermany)-trained,PSI on VinDr normals (normal radiographs only),24,"0.35 [-0.07, 0.66]",0.093,0.35,0.099,1.000
+VinDr third-site AUC,Pediatric (Kermany)-trained,"Reliance on real RSNA opacities (removal, Table 20)",24,"-0.36 [-0.68, 0.05]",0.082,-0.39,0.068,1.000
+VinDr third-site AUC,Pediatric (Kermany)-trained,Grad-CAM energy lift on RSNA boxes,24,"0.73 [0.48, 0.88]",<0.001,0.76,<0.001,0.002
+VinDr third-site AUC,Adult (RSNA)-trained,In-domain test AUC,24,"0.51 [0.11, 0.80]",0.012,–,–,0.233
+VinDr third-site AUC,Adult (RSNA)-trained,Cross-population AUC (the other training site),24,"0.52 [0.05, 0.82]",0.010,0.28,0.192,0.212
+VinDr third-site AUC,Adult (RSNA)-trained,PSI on source-population normals,24,"0.19 [-0.29, 0.68]",0.377,-0.36,0.093,1.000
+VinDr third-site AUC,Adult (RSNA)-trained,PSI on VinDr normals (normal radiographs only),24,"0.74 [0.46, 0.89]",<0.001,0.64,<0.001,0.001
+VinDr third-site AUC,Adult (RSNA)-trained,"Reliance on real RSNA opacities (removal, Table 20)",24,"-0.55 [-0.80, -0.18]",0.006,-0.73,<0.001,0.138
+VinDr third-site AUC,Adult (RSNA)-trained,Grad-CAM energy lift on RSNA boxes,24,"-0.65 [-0.82, -0.37]",<0.001,-0.55,0.007,0.015

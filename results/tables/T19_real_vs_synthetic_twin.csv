@@ -1,0 +1,7 @@
+Training population,Backgrounds,"PC real / twin / sham, ×0.5","PC real / twin / sham, ×1","PC real / twin / sham, ×2","Real opacity > sham map (paired, ×1)",Δ PC (real − twin) [95% CI],"CCC (real, twin)","Spearman ρ (real, twin) across models",Wilcoxon p
+Pediatric (Kermany),Pediatric backgrounds,0.52 / 0.51 / 0.50,0.53 / 0.52 / 0.51,0.55 / 0.55 / 0.52,0.63,"0.004 [0.003, 0.006]",0.92,0.95,<0.001
+Pediatric (Kermany),Adult backgrounds (RSNA),0.51 / 0.51 / 0.51,0.53 / 0.53 / 0.51,0.56 / 0.56 / 0.53,0.61,"0.005 [0.003, 0.007]",0.92,0.96,<0.001
+Pediatric (Kermany),Adult backgrounds (VinDr),0.51 / 0.51 / 0.51,0.54 / 0.53 / 0.51,0.58 / 0.56 / 0.53,0.63,"0.009 [0.007, 0.010]",0.93,0.98,<0.001
+Adult (RSNA),Pediatric backgrounds,0.55 / 0.53 / 0.51,0.60 / 0.58 / 0.53,0.67 / 0.67 / 0.58,0.75,"0.011 [0.007, 0.015]",0.93,0.96,<0.001
+Adult (RSNA),Adult backgrounds (RSNA),0.58 / 0.56 / 0.53,0.67 / 0.64 / 0.56,0.76 / 0.76 / 0.64,0.78,"0.024 [0.019, 0.029]",0.93,0.98,<0.001
+Adult (RSNA),Adult backgrounds (VinDr),0.57 / 0.55 / 0.52,0.66 / 0.62 / 0.55,0.75 / 0.73 / 0.61,0.75,"0.025 [0.021, 0.029]",0.92,0.98,<0.001

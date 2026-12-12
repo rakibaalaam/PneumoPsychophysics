@@ -1,0 +1,865 @@
+direction,arch,bg,condition,contrast,physical,pc,pc_paired
+K,resnet50,K,"focal, size 0.35",0.03,True,0.5008125,0.5225
+K,resnet50,K,"focal, size 0.35",0.05,True,0.5001625,0.565
+K,resnet50,K,"focal, size 0.35",0.08,True,0.5025,0.56
+K,resnet50,K,"focal, size 0.35",0.12,True,0.5079,0.645
+K,resnet50,K,"focal, size 0.35",0.18,True,0.5152625,0.68
+K,resnet50,K,"focal, size 0.35",0.27,True,0.51955,0.715
+K,resnet50,K,"focal, size 0.35",0.4,True,0.531475,0.78
+K,resnet50,K,"focal, size 0.35",0.55,False,0.5352,0.75
+K,resnet50,K,"focal, size 0.35",0.75,False,0.5290625,0.705
+K,resnet50,K,"lobar/whole-lung, size 1",0.03,True,0.49956249999999996,0.445
+K,resnet50,K,"lobar/whole-lung, size 1",0.05,True,0.4987625,0.495
+K,resnet50,K,"lobar/whole-lung, size 1",0.08,True,0.5042749999999999,0.575
+K,resnet50,K,"lobar/whole-lung, size 1",0.12,True,0.506075,0.59
+K,resnet50,K,"lobar/whole-lung, size 1",0.18,True,0.5072875,0.595
+K,resnet50,K,"lobar/whole-lung, size 1",0.27,True,0.5236,0.65
+K,resnet50,K,"lobar/whole-lung, size 1",0.4,True,0.54845,0.7675
+K,resnet50,K,"lobar/whole-lung, size 1",0.55,False,0.577025,0.8
+K,resnet50,K,"lobar/whole-lung, size 1",0.75,False,0.6017999999999999,0.805
+K,resnet50,K,diffuse bilateral,0.03,True,0.5101,0.725
+K,resnet50,K,diffuse bilateral,0.05,True,0.519825,0.765
+K,resnet50,K,diffuse bilateral,0.08,True,0.561625,0.925
+K,resnet50,K,diffuse bilateral,0.12,True,0.61635,0.965
+K,resnet50,K,diffuse bilateral,0.18,True,0.7122749999999999,0.975
+K,resnet50,K,diffuse bilateral,0.27,True,0.8081999999999999,0.99
+K,resnet50,K,diffuse bilateral,0.4,True,0.8378749999999999,0.97
+K,resnet50,K,diffuse bilateral,0.55,False,0.7984,0.88
+K,resnet50,K,diffuse bilateral,0.75,False,0.7498750000000001,0.815
+K,resnet50,R,"focal, size 0.35",0.03,True,0.501075,0.56
+K,resnet50,R,"focal, size 0.35",0.05,True,0.503225,0.61
+K,resnet50,R,"focal, size 0.35",0.08,True,0.50665,0.665
+K,resnet50,R,"focal, size 0.35",0.12,True,0.5122,0.65
+K,resnet50,R,"focal, size 0.35",0.18,True,0.51985,0.77
+K,resnet50,R,"focal, size 0.35",0.27,True,0.5254,0.75
+K,resnet50,R,"focal, size 0.35",0.4,True,0.532625,0.74
+K,resnet50,R,"focal, size 0.35",0.55,False,0.5419999999999999,0.715
+K,resnet50,R,"focal, size 0.35",0.75,False,0.5529749999999999,0.785
+K,resnet50,R,"lobar/whole-lung, size 1",0.03,True,0.49942499999999995,0.47
+K,resnet50,R,"lobar/whole-lung, size 1",0.05,True,0.5022,0.52
+K,resnet50,R,"lobar/whole-lung, size 1",0.08,True,0.5033,0.55
+K,resnet50,R,"lobar/whole-lung, size 1",0.12,True,0.5105249999999999,0.615
+K,resnet50,R,"lobar/whole-lung, size 1",0.18,True,0.519925,0.645
+K,resnet50,R,"lobar/whole-lung, size 1",0.27,True,0.5535,0.76
+K,resnet50,R,"lobar/whole-lung, size 1",0.4,True,0.5793499999999999,0.83
+K,resnet50,R,"lobar/whole-lung, size 1",0.55,False,0.5986499999999999,0.855
+K,resnet50,R,"lobar/whole-lung, size 1",0.75,False,0.6019374999999999,0.835
+K,resnet50,R,diffuse bilateral,0.03,True,0.5167,0.74
+K,resnet50,R,diffuse bilateral,0.05,True,0.5453,0.8875
+K,resnet50,R,diffuse bilateral,0.08,True,0.60005,0.955
+K,resnet50,R,diffuse bilateral,0.12,True,0.6822499999999999,0.955
+K,resnet50,R,diffuse bilateral,0.18,True,0.7802,0.95
+K,resnet50,R,diffuse bilateral,0.27,True,0.791375,0.895
+K,resnet50,R,diffuse bilateral,0.4,True,0.755675,0.845
+K,resnet50,R,diffuse bilateral,0.55,False,0.71745,0.79
+K,resnet50,R,diffuse bilateral,0.75,False,0.7052250000000001,0.785
+K,densenet121,K,"focal, size 0.35",0.03,True,0.5003625,0.5175
+K,densenet121,K,"focal, size 0.35",0.05,True,0.5018374999999999,0.5575
+K,densenet121,K,"focal, size 0.35",0.08,True,0.5038625,0.63
+K,densenet121,K,"focal, size 0.35",0.12,True,0.5093625,0.7225
+K,densenet121,K,"focal, size 0.35",0.18,True,0.516425,0.78
+K,densenet121,K,"focal, size 0.35",0.27,True,0.5252625,0.805
+K,densenet121,K,"focal, size 0.35",0.4,True,0.53595,0.7975
+K,densenet121,K,"focal, size 0.35",0.55,False,0.5337625,0.75
+K,densenet121,K,"focal, size 0.35",0.75,False,0.52985,0.79
+K,densenet121,K,"lobar/whole-lung, size 1",0.03,True,0.49884999999999996,0.47
+K,densenet121,K,"lobar/whole-lung, size 1",0.05,True,0.5000875,0.48
+K,densenet121,K,"lobar/whole-lung, size 1",0.08,True,0.5024125,0.5275
+K,densenet121,K,"lobar/whole-lung, size 1",0.12,True,0.5063624999999999,0.57
+K,densenet121,K,"lobar/whole-lung, size 1",0.18,True,0.5094249999999999,0.585
+K,densenet121,K,"lobar/whole-lung, size 1",0.27,True,0.527625,0.725
+K,densenet121,K,"lobar/whole-lung, size 1",0.4,True,0.5570124999999999,0.79
+K,densenet121,K,"lobar/whole-lung, size 1",0.55,False,0.5882625,0.855
+K,densenet121,K,"lobar/whole-lung, size 1",0.75,False,0.599575,0.895
+K,densenet121,K,diffuse bilateral,0.03,True,0.5087125,0.7925
+K,densenet121,K,diffuse bilateral,0.05,True,0.5194,0.905
+K,densenet121,K,diffuse bilateral,0.08,True,0.547075,0.955
+K,densenet121,K,diffuse bilateral,0.12,True,0.5978,0.99
+K,densenet121,K,diffuse bilateral,0.18,True,0.6842999999999999,0.995
+K,densenet121,K,diffuse bilateral,0.27,True,0.8058250000000001,0.995
+K,densenet121,K,diffuse bilateral,0.4,True,0.887025,0.995
+K,densenet121,K,diffuse bilateral,0.55,False,0.9121125000000001,1.0
+K,densenet121,K,diffuse bilateral,0.75,False,0.9016874999999999,1.0
+K,densenet121,R,"focal, size 0.35",0.03,True,0.5019125,0.6
+K,densenet121,R,"focal, size 0.35",0.05,True,0.5023875,0.6025
+K,densenet121,R,"focal, size 0.35",0.08,True,0.5088125,0.73
+K,densenet121,R,"focal, size 0.35",0.12,True,0.515525,0.8175
+K,densenet121,R,"focal, size 0.35",0.18,True,0.5271375,0.8425
+K,densenet121,R,"focal, size 0.35",0.27,True,0.5399875000000001,0.885
+K,densenet121,R,"focal, size 0.35",0.4,True,0.546125,0.84
+K,densenet121,R,"focal, size 0.35",0.55,False,0.552225,0.875
+K,densenet121,R,"focal, size 0.35",0.75,False,0.5539375,0.86
+K,densenet121,R,"lobar/whole-lung, size 1",0.03,True,0.49965000000000004,0.495
+K,densenet121,R,"lobar/whole-lung, size 1",0.05,True,0.5016750000000001,0.535
+K,densenet121,R,"lobar/whole-lung, size 1",0.08,True,0.5031125,0.605
+K,densenet121,R,"lobar/whole-lung, size 1",0.12,True,0.5074625,0.64
+K,densenet121,R,"lobar/whole-lung, size 1",0.18,True,0.5156000000000001,0.695
+K,densenet121,R,"lobar/whole-lung, size 1",0.27,True,0.5364375,0.77
+K,densenet121,R,"lobar/whole-lung, size 1",0.4,True,0.5676125000000001,0.87
+K,densenet121,R,"lobar/whole-lung, size 1",0.55,False,0.6008125000000001,0.885
+K,densenet121,R,"lobar/whole-lung, size 1",0.75,False,0.6139249999999999,0.86
+K,densenet121,R,diffuse bilateral,0.03,True,0.5167875,0.915
+K,densenet121,R,diffuse bilateral,0.05,True,0.5412125,0.98
+K,densenet121,R,diffuse bilateral,0.08,True,0.5977375,1.0
+K,densenet121,R,diffuse bilateral,0.12,True,0.6802000000000001,1.0
+K,densenet121,R,diffuse bilateral,0.18,True,0.7933,1.0
+K,densenet121,R,diffuse bilateral,0.27,True,0.8758,1.0
+K,densenet121,R,diffuse bilateral,0.4,True,0.9143875,0.985
+K,densenet121,R,diffuse bilateral,0.55,False,0.913775,0.965
+K,densenet121,R,diffuse bilateral,0.75,False,0.893125,0.955
+K,densenet_cxr,K,"focal, size 0.35",0.03,True,0.5009874999999999,0.5125
+K,densenet_cxr,K,"focal, size 0.35",0.05,True,0.5024375000000001,0.5725
+K,densenet_cxr,K,"focal, size 0.35",0.08,True,0.5076,0.655
+K,densenet_cxr,K,"focal, size 0.35",0.12,True,0.5163375,0.7275
+K,densenet_cxr,K,"focal, size 0.35",0.18,True,0.5245375,0.82
+K,densenet_cxr,K,"focal, size 0.35",0.27,True,0.5497,0.82
+K,densenet_cxr,K,"focal, size 0.35",0.4,True,0.5537875000000001,0.745
+K,densenet_cxr,K,"focal, size 0.35",0.55,False,0.5354875,0.695
+K,densenet_cxr,K,"focal, size 0.35",0.75,False,0.5192875,0.63
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.03,True,0.499,0.4125
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.05,True,0.49981250000000005,0.4775
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.08,True,0.5047,0.535
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.12,True,0.511575,0.585
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.18,True,0.5215625,0.635
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.27,True,0.560925,0.785
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.4,True,0.5999875,0.84
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.55,False,0.6536750000000001,0.9
+K,densenet_cxr,K,"lobar/whole-lung, size 1",0.75,False,0.6464,0.86
+K,densenet_cxr,K,diffuse bilateral,0.03,True,0.5078625,0.72
+K,densenet_cxr,K,diffuse bilateral,0.05,True,0.517625,0.7525
+K,densenet_cxr,K,diffuse bilateral,0.08,True,0.53925,0.83
+K,densenet_cxr,K,diffuse bilateral,0.12,True,0.5790125,0.92
+K,densenet_cxr,K,diffuse bilateral,0.18,True,0.6665375,0.965
+K,densenet_cxr,K,diffuse bilateral,0.27,True,0.8035,1.0
+K,densenet_cxr,K,diffuse bilateral,0.4,True,0.947775,1.0
+K,densenet_cxr,K,diffuse bilateral,0.55,False,0.9875499999999999,1.0
+K,densenet_cxr,K,diffuse bilateral,0.75,False,0.9622999999999999,0.96
+K,densenet_cxr,R,"focal, size 0.35",0.03,True,0.5032375,0.645
+K,densenet_cxr,R,"focal, size 0.35",0.05,True,0.5081625,0.67
+K,densenet_cxr,R,"focal, size 0.35",0.08,True,0.5163249999999999,0.7
+K,densenet_cxr,R,"focal, size 0.35",0.12,True,0.5307625,0.8
+K,densenet_cxr,R,"focal, size 0.35",0.18,True,0.5552375,0.805
+K,densenet_cxr,R,"focal, size 0.35",0.27,True,0.5545,0.795
+K,densenet_cxr,R,"focal, size 0.35",0.4,True,0.5423125,0.7075
+K,densenet_cxr,R,"focal, size 0.35",0.55,False,0.5430375000000001,0.66
+K,densenet_cxr,R,"focal, size 0.35",0.75,False,0.504875,0.45
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.03,True,0.50055,0.53
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.05,True,0.5047875,0.565
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.08,True,0.512375,0.67
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.12,True,0.5297375,0.715
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.18,True,0.554725,0.785
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.27,True,0.5996,0.86
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.4,True,0.6182375,0.85
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.55,False,0.6269,0.83
+K,densenet_cxr,R,"lobar/whole-lung, size 1",0.75,False,0.6429375,0.825
+K,densenet_cxr,R,diffuse bilateral,0.03,True,0.512075,0.75
+K,densenet_cxr,R,diffuse bilateral,0.05,True,0.5199374999999999,0.78
+K,densenet_cxr,R,diffuse bilateral,0.08,True,0.546175,0.91
+K,densenet_cxr,R,diffuse bilateral,0.12,True,0.5814,0.94
+K,densenet_cxr,R,diffuse bilateral,0.18,True,0.6577125000000001,0.985
+K,densenet_cxr,R,diffuse bilateral,0.27,True,0.783125,0.995
+K,densenet_cxr,R,diffuse bilateral,0.4,True,0.9167000000000001,1.0
+K,densenet_cxr,R,diffuse bilateral,0.55,False,0.9699375,0.995
+K,densenet_cxr,R,diffuse bilateral,0.75,False,0.9627874999999999,0.935
+K,effnet_b0,K,"focal, size 0.35",0.03,True,0.49981250000000005,0.5225
+K,effnet_b0,K,"focal, size 0.35",0.05,True,0.5006499999999999,0.5425
+K,effnet_b0,K,"focal, size 0.35",0.08,True,0.5021,0.575
+K,effnet_b0,K,"focal, size 0.35",0.12,True,0.5055375,0.6375
+K,effnet_b0,K,"focal, size 0.35",0.18,True,0.5106,0.735
+K,effnet_b0,K,"focal, size 0.35",0.27,True,0.5119,0.615
+K,effnet_b0,K,"focal, size 0.35",0.4,True,0.5270125,0.66
+K,effnet_b0,K,"focal, size 0.35",0.55,False,0.52655,0.685
+K,effnet_b0,K,"focal, size 0.35",0.75,False,0.5289625,0.695
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.03,True,0.49825,0.41
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.05,True,0.49805,0.41
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.08,True,0.50005,0.47
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.12,True,0.500775,0.485
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.18,True,0.4997625,0.465
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.27,True,0.5052375,0.56
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.4,True,0.515825,0.6
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.55,False,0.543475,0.68
+K,effnet_b0,K,"lobar/whole-lung, size 1",0.75,False,0.549025,0.68
+K,effnet_b0,K,diffuse bilateral,0.03,True,0.5059,0.7
+K,effnet_b0,K,diffuse bilateral,0.05,True,0.51605,0.815
+K,effnet_b0,K,diffuse bilateral,0.08,True,0.5383625,0.885
+K,effnet_b0,K,diffuse bilateral,0.12,True,0.5815124999999999,0.965
+K,effnet_b0,K,diffuse bilateral,0.18,True,0.655775,0.985
+K,effnet_b0,K,diffuse bilateral,0.27,True,0.7531375,0.99
+K,effnet_b0,K,diffuse bilateral,0.4,True,0.81625,0.99
+K,effnet_b0,K,diffuse bilateral,0.55,False,0.8331000000000001,0.985
+K,effnet_b0,K,diffuse bilateral,0.75,False,0.8394999999999999,0.96
+K,effnet_b0,R,"focal, size 0.35",0.03,True,0.5011249999999999,0.585
+K,effnet_b0,R,"focal, size 0.35",0.05,True,0.5017375,0.57
+K,effnet_b0,R,"focal, size 0.35",0.08,True,0.50335,0.6225
+K,effnet_b0,R,"focal, size 0.35",0.12,True,0.5093125,0.7725
+K,effnet_b0,R,"focal, size 0.35",0.18,True,0.5165000000000001,0.755
+K,effnet_b0,R,"focal, size 0.35",0.27,True,0.5258499999999999,0.755
+K,effnet_b0,R,"focal, size 0.35",0.4,True,0.535025,0.76
+K,effnet_b0,R,"focal, size 0.35",0.55,False,0.537825,0.765
+K,effnet_b0,R,"focal, size 0.35",0.75,False,0.5385375,0.72
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.03,True,0.4986,0.465
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.05,True,0.4975,0.45
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.08,True,0.4990625,0.51
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.12,True,0.5019,0.525
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.18,True,0.5083874999999999,0.575
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.27,True,0.52515,0.71
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.4,True,0.5501375,0.79
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.55,False,0.5621,0.805
+K,effnet_b0,R,"lobar/whole-lung, size 1",0.75,False,0.58365,0.78
+K,effnet_b0,R,diffuse bilateral,0.03,True,0.5029374999999999,0.62
+K,effnet_b0,R,diffuse bilateral,0.05,True,0.5059125,0.685
+K,effnet_b0,R,diffuse bilateral,0.08,True,0.5359125,0.78
+K,effnet_b0,R,diffuse bilateral,0.12,True,0.591275,0.91
+K,effnet_b0,R,diffuse bilateral,0.18,True,0.6903999999999999,0.985
+K,effnet_b0,R,diffuse bilateral,0.27,True,0.7879999999999999,0.985
+K,effnet_b0,R,diffuse bilateral,0.4,True,0.8478125,0.965
+K,effnet_b0,R,diffuse bilateral,0.55,False,0.8582749999999999,0.965
+K,effnet_b0,R,diffuse bilateral,0.75,False,0.8629875,0.955
+K,mobilenet_v3,K,"focal, size 0.35",0.03,True,0.5000249999999999,0.5075
+K,mobilenet_v3,K,"focal, size 0.35",0.05,True,0.5001625,0.5125
+K,mobilenet_v3,K,"focal, size 0.35",0.08,True,0.5015125,0.5675
+K,mobilenet_v3,K,"focal, size 0.35",0.12,True,0.5062625,0.6425
+K,mobilenet_v3,K,"focal, size 0.35",0.18,True,0.5099374999999999,0.69
+K,mobilenet_v3,K,"focal, size 0.35",0.27,True,0.5153249999999999,0.685
+K,mobilenet_v3,K,"focal, size 0.35",0.4,True,0.5316,0.755
+K,mobilenet_v3,K,"focal, size 0.35",0.55,False,0.5352250000000001,0.76
+K,mobilenet_v3,K,"focal, size 0.35",0.75,False,0.5417125,0.775
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.03,True,0.4989,0.38
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.05,True,0.49908749999999996,0.4425
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.08,True,0.5022875,0.5225
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.12,True,0.5003624999999999,0.47
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.18,True,0.5039875,0.53
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.27,True,0.51345,0.6
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.4,True,0.5298125,0.705
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.55,False,0.545925,0.735
+K,mobilenet_v3,K,"lobar/whole-lung, size 1",0.75,False,0.5398125,0.6825
+K,mobilenet_v3,K,diffuse bilateral,0.03,True,0.505525,0.675
+K,mobilenet_v3,K,diffuse bilateral,0.05,True,0.51485,0.785
+K,mobilenet_v3,K,diffuse bilateral,0.08,True,0.5403375,0.8925
+K,mobilenet_v3,K,diffuse bilateral,0.12,True,0.5821625,0.935
+K,mobilenet_v3,K,diffuse bilateral,0.18,True,0.66035,0.985
+K,mobilenet_v3,K,diffuse bilateral,0.27,True,0.7637999999999999,0.995
+K,mobilenet_v3,K,diffuse bilateral,0.4,True,0.8444125,0.99
+K,mobilenet_v3,K,diffuse bilateral,0.55,False,0.8832,0.985
+K,mobilenet_v3,K,diffuse bilateral,0.75,False,0.9088749999999999,0.985
+K,mobilenet_v3,R,"focal, size 0.35",0.03,True,0.500975,0.595
+K,mobilenet_v3,R,"focal, size 0.35",0.05,True,0.5017625,0.595
+K,mobilenet_v3,R,"focal, size 0.35",0.08,True,0.5045375,0.7
+K,mobilenet_v3,R,"focal, size 0.35",0.12,True,0.50925,0.7425
+K,mobilenet_v3,R,"focal, size 0.35",0.18,True,0.5183375,0.795
+K,mobilenet_v3,R,"focal, size 0.35",0.27,True,0.52905,0.855
+K,mobilenet_v3,R,"focal, size 0.35",0.4,True,0.5470375,0.83
+K,mobilenet_v3,R,"focal, size 0.35",0.55,False,0.5658,0.87
+K,mobilenet_v3,R,"focal, size 0.35",0.75,False,0.5829125000000001,0.9
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.03,True,0.5003375,0.5175
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.05,True,0.501225,0.54
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.08,True,0.502675,0.565
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.12,True,0.5061125,0.6
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.18,True,0.516425,0.715
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.27,True,0.528775,0.765
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.4,True,0.5567624999999999,0.8175
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.55,False,0.5763750000000001,0.84
+K,mobilenet_v3,R,"lobar/whole-lung, size 1",0.75,False,0.6099875,0.91
+K,mobilenet_v3,R,diffuse bilateral,0.03,True,0.5062125000000001,0.6775
+K,mobilenet_v3,R,diffuse bilateral,0.05,True,0.5164,0.7975
+K,mobilenet_v3,R,diffuse bilateral,0.08,True,0.5414,0.88
+K,mobilenet_v3,R,diffuse bilateral,0.12,True,0.5920125,0.9475
+K,mobilenet_v3,R,diffuse bilateral,0.18,True,0.6913750000000001,0.965
+K,mobilenet_v3,R,diffuse bilateral,0.27,True,0.8043250000000001,0.965
+K,mobilenet_v3,R,diffuse bilateral,0.4,True,0.8843875,0.955
+K,mobilenet_v3,R,diffuse bilateral,0.55,False,0.9089499999999999,0.95
+K,mobilenet_v3,R,diffuse bilateral,0.75,False,0.9185500000000001,0.94
+K,convnext_t,K,"focal, size 0.35",0.03,True,0.500575,0.5325
+K,convnext_t,K,"focal, size 0.35",0.05,True,0.501375,0.55
+K,convnext_t,K,"focal, size 0.35",0.08,True,0.5052,0.63
+K,convnext_t,K,"focal, size 0.35",0.12,True,0.5099375,0.73
+K,convnext_t,K,"focal, size 0.35",0.18,True,0.5167625,0.8125
+K,convnext_t,K,"focal, size 0.35",0.27,True,0.520925,0.8075
+K,convnext_t,K,"focal, size 0.35",0.4,True,0.540475,0.8475
+K,convnext_t,K,"focal, size 0.35",0.55,False,0.533675,0.85
+K,convnext_t,K,"focal, size 0.35",0.75,False,0.5400750000000001,0.875
+K,convnext_t,K,"lobar/whole-lung, size 1",0.03,True,0.5008374999999999,0.525
+K,convnext_t,K,"lobar/whole-lung, size 1",0.05,True,0.5016375,0.59
+K,convnext_t,K,"lobar/whole-lung, size 1",0.08,True,0.5049750000000001,0.62
+K,convnext_t,K,"lobar/whole-lung, size 1",0.12,True,0.5089875,0.625
+K,convnext_t,K,"lobar/whole-lung, size 1",0.18,True,0.5161874999999999,0.6775
+K,convnext_t,K,"lobar/whole-lung, size 1",0.27,True,0.5302625000000001,0.795
+K,convnext_t,K,"lobar/whole-lung, size 1",0.4,True,0.5542124999999999,0.85
+K,convnext_t,K,"lobar/whole-lung, size 1",0.55,False,0.578325,0.8525
+K,convnext_t,K,"lobar/whole-lung, size 1",0.75,False,0.5951125,0.905
+K,convnext_t,K,diffuse bilateral,0.03,True,0.5090125000000001,0.8525
+K,convnext_t,K,diffuse bilateral,0.05,True,0.5195124999999999,0.925
+K,convnext_t,K,diffuse bilateral,0.08,True,0.5467375,0.99
+K,convnext_t,K,diffuse bilateral,0.12,True,0.5925125,0.985
+K,convnext_t,K,diffuse bilateral,0.18,True,0.663775,0.99
+K,convnext_t,K,diffuse bilateral,0.27,True,0.7395999999999999,0.98
+K,convnext_t,K,diffuse bilateral,0.4,True,0.787225,0.9725
+K,convnext_t,K,diffuse bilateral,0.55,False,0.7651875000000001,0.885
+K,convnext_t,K,diffuse bilateral,0.75,False,0.6943,0.79
+K,convnext_t,R,"focal, size 0.35",0.03,True,0.5007250000000001,0.5975
+K,convnext_t,R,"focal, size 0.35",0.05,True,0.5034624999999999,0.6525
+K,convnext_t,R,"focal, size 0.35",0.08,True,0.508975,0.815
+K,convnext_t,R,"focal, size 0.35",0.12,True,0.5135625,0.79
+K,convnext_t,R,"focal, size 0.35",0.18,True,0.524725,0.86
+K,convnext_t,R,"focal, size 0.35",0.27,True,0.5341625,0.875
+K,convnext_t,R,"focal, size 0.35",0.4,True,0.5519875000000001,0.9325
+K,convnext_t,R,"focal, size 0.35",0.55,False,0.56175,0.865
+K,convnext_t,R,"focal, size 0.35",0.75,False,0.5703874999999999,0.8625
+K,convnext_t,R,"lobar/whole-lung, size 1",0.03,True,0.4990375,0.435
+K,convnext_t,R,"lobar/whole-lung, size 1",0.05,True,0.5008,0.545
+K,convnext_t,R,"lobar/whole-lung, size 1",0.08,True,0.5033124999999999,0.555
+K,convnext_t,R,"lobar/whole-lung, size 1",0.12,True,0.5075875,0.6375
+K,convnext_t,R,"lobar/whole-lung, size 1",0.18,True,0.52135,0.755
+K,convnext_t,R,"lobar/whole-lung, size 1",0.27,True,0.5437875,0.855
+K,convnext_t,R,"lobar/whole-lung, size 1",0.4,True,0.5707625000000001,0.89
+K,convnext_t,R,"lobar/whole-lung, size 1",0.55,False,0.5928875,0.88
+K,convnext_t,R,"lobar/whole-lung, size 1",0.75,False,0.6259250000000001,0.89
+K,convnext_t,R,diffuse bilateral,0.03,True,0.5130875,0.81
+K,convnext_t,R,diffuse bilateral,0.05,True,0.532475,0.92
+K,convnext_t,R,diffuse bilateral,0.08,True,0.5763625,0.975
+K,convnext_t,R,diffuse bilateral,0.12,True,0.6412125000000001,0.99
+K,convnext_t,R,diffuse bilateral,0.18,True,0.7269999999999999,0.985
+K,convnext_t,R,diffuse bilateral,0.27,True,0.770625,0.955
+K,convnext_t,R,diffuse bilateral,0.4,True,0.7757999999999998,0.885
+K,convnext_t,R,diffuse bilateral,0.55,False,0.7499750000000001,0.82
+K,convnext_t,R,diffuse bilateral,0.75,False,0.71415,0.77
+K,deit_s,K,"focal, size 0.35",0.03,True,0.4997625,0.45
+K,deit_s,K,"focal, size 0.35",0.05,True,0.500625,0.5
+K,deit_s,K,"focal, size 0.35",0.08,True,0.5030375,0.62
+K,deit_s,K,"focal, size 0.35",0.12,True,0.508675,0.685
+K,deit_s,K,"focal, size 0.35",0.18,True,0.511475,0.705
+K,deit_s,K,"focal, size 0.35",0.27,True,0.51905,0.7875
+K,deit_s,K,"focal, size 0.35",0.4,True,0.529675,0.785
+K,deit_s,K,"focal, size 0.35",0.55,False,0.52205,0.7875
+K,deit_s,K,"focal, size 0.35",0.75,False,0.5273375,0.76
+K,deit_s,K,"lobar/whole-lung, size 1",0.03,True,0.4995875,0.46
+K,deit_s,K,"lobar/whole-lung, size 1",0.05,True,0.5004875,0.5025
+K,deit_s,K,"lobar/whole-lung, size 1",0.08,True,0.5037874999999999,0.5725
+K,deit_s,K,"lobar/whole-lung, size 1",0.12,True,0.506325,0.55
+K,deit_s,K,"lobar/whole-lung, size 1",0.18,True,0.50975,0.5575
+K,deit_s,K,"lobar/whole-lung, size 1",0.27,True,0.5265000000000001,0.7275
+K,deit_s,K,"lobar/whole-lung, size 1",0.4,True,0.5452750000000001,0.76
+K,deit_s,K,"lobar/whole-lung, size 1",0.55,False,0.5680375,0.845
+K,deit_s,K,"lobar/whole-lung, size 1",0.75,False,0.5737374999999999,0.815
+K,deit_s,K,diffuse bilateral,0.03,True,0.5102125000000001,0.87
+K,deit_s,K,diffuse bilateral,0.05,True,0.5191624999999999,0.95
+K,deit_s,K,diffuse bilateral,0.08,True,0.5434749999999999,0.975
+K,deit_s,K,diffuse bilateral,0.12,True,0.584625,0.99
+K,deit_s,K,diffuse bilateral,0.18,True,0.6648,0.995
+K,deit_s,K,diffuse bilateral,0.27,True,0.77625,0.99
+K,deit_s,K,diffuse bilateral,0.4,True,0.8536499999999999,0.985
+K,deit_s,K,diffuse bilateral,0.55,False,0.852225,0.975
+K,deit_s,K,diffuse bilateral,0.75,False,0.7870999999999999,0.915
+K,deit_s,R,"focal, size 0.35",0.03,True,0.5006,0.55
+K,deit_s,R,"focal, size 0.35",0.05,True,0.501225,0.5925
+K,deit_s,R,"focal, size 0.35",0.08,True,0.5067249999999999,0.7775
+K,deit_s,R,"focal, size 0.35",0.12,True,0.5120125,0.7725
+K,deit_s,R,"focal, size 0.35",0.18,True,0.5223375,0.84
+K,deit_s,R,"focal, size 0.35",0.27,True,0.5317000000000001,0.865
+K,deit_s,R,"focal, size 0.35",0.4,True,0.5373625,0.85
+K,deit_s,R,"focal, size 0.35",0.55,False,0.5576249999999999,0.875
+K,deit_s,R,"focal, size 0.35",0.75,False,0.5744375,0.8575
+K,deit_s,R,"lobar/whole-lung, size 1",0.03,True,0.49908749999999996,0.4325
+K,deit_s,R,"lobar/whole-lung, size 1",0.05,True,0.500625,0.455
+K,deit_s,R,"lobar/whole-lung, size 1",0.08,True,0.5033249999999999,0.5225
+K,deit_s,R,"lobar/whole-lung, size 1",0.12,True,0.5072,0.585
+K,deit_s,R,"lobar/whole-lung, size 1",0.18,True,0.5162125000000001,0.665
+K,deit_s,R,"lobar/whole-lung, size 1",0.27,True,0.5383749999999999,0.7475
+K,deit_s,R,"lobar/whole-lung, size 1",0.4,True,0.56215,0.8
+K,deit_s,R,"lobar/whole-lung, size 1",0.55,False,0.57895,0.88
+K,deit_s,R,"lobar/whole-lung, size 1",0.75,False,0.6011875,0.855
+K,deit_s,R,diffuse bilateral,0.03,True,0.5131875,0.865
+K,deit_s,R,diffuse bilateral,0.05,True,0.530875,0.975
+K,deit_s,R,diffuse bilateral,0.08,True,0.575175,0.985
+K,deit_s,R,diffuse bilateral,0.12,True,0.6561125,0.995
+K,deit_s,R,diffuse bilateral,0.18,True,0.7724500000000001,0.995
+K,deit_s,R,diffuse bilateral,0.27,True,0.8720125,0.995
+K,deit_s,R,diffuse bilateral,0.4,True,0.9093875,0.99
+K,deit_s,R,diffuse bilateral,0.55,False,0.89035,0.955
+K,deit_s,R,diffuse bilateral,0.75,False,0.8491,0.92
+K,swin_t,K,"focal, size 0.35",0.03,True,0.49985,0.4475
+K,swin_t,K,"focal, size 0.35",0.05,True,0.5005875000000001,0.505
+K,swin_t,K,"focal, size 0.35",0.08,True,0.503375,0.5825
+K,swin_t,K,"focal, size 0.35",0.12,True,0.5072125,0.6625
+K,swin_t,K,"focal, size 0.35",0.18,True,0.5106375,0.7225
+K,swin_t,K,"focal, size 0.35",0.27,True,0.5157125,0.795
+K,swin_t,K,"focal, size 0.35",0.4,True,0.5275750000000001,0.815
+K,swin_t,K,"focal, size 0.35",0.55,False,0.5255249999999999,0.84
+K,swin_t,K,"focal, size 0.35",0.75,False,0.5305624999999999,0.8475
+K,swin_t,K,"lobar/whole-lung, size 1",0.03,True,0.4988249999999999,0.355
+K,swin_t,K,"lobar/whole-lung, size 1",0.05,True,0.499325,0.46
+K,swin_t,K,"lobar/whole-lung, size 1",0.08,True,0.500625,0.505
+K,swin_t,K,"lobar/whole-lung, size 1",0.12,True,0.5056999999999999,0.52
+K,swin_t,K,"lobar/whole-lung, size 1",0.18,True,0.5039,0.53
+K,swin_t,K,"lobar/whole-lung, size 1",0.27,True,0.5178250000000001,0.65
+K,swin_t,K,"lobar/whole-lung, size 1",0.4,True,0.5415375,0.795
+K,swin_t,K,"lobar/whole-lung, size 1",0.55,False,0.577725,0.875
+K,swin_t,K,"lobar/whole-lung, size 1",0.75,False,0.601025,0.905
+K,swin_t,K,diffuse bilateral,0.03,True,0.50555,0.755
+K,swin_t,K,diffuse bilateral,0.05,True,0.5142,0.895
+K,swin_t,K,diffuse bilateral,0.08,True,0.537875,0.965
+K,swin_t,K,diffuse bilateral,0.12,True,0.5758,0.995
+K,swin_t,K,diffuse bilateral,0.18,True,0.6433374999999999,1.0
+K,swin_t,K,diffuse bilateral,0.27,True,0.73905,0.995
+K,swin_t,K,diffuse bilateral,0.4,True,0.8046125,0.995
+K,swin_t,K,diffuse bilateral,0.55,False,0.8016,0.99
+K,swin_t,K,diffuse bilateral,0.75,False,0.7393875,0.91
+K,swin_t,R,"focal, size 0.35",0.03,True,0.5010625000000001,0.5825
+K,swin_t,R,"focal, size 0.35",0.05,True,0.5024875,0.6125
+K,swin_t,R,"focal, size 0.35",0.08,True,0.50645,0.7775
+K,swin_t,R,"focal, size 0.35",0.12,True,0.5122249999999999,0.795
+K,swin_t,R,"focal, size 0.35",0.18,True,0.5201749999999999,0.8225
+K,swin_t,R,"focal, size 0.35",0.27,True,0.527275,0.87
+K,swin_t,R,"focal, size 0.35",0.4,True,0.5293125000000001,0.795
+K,swin_t,R,"focal, size 0.35",0.55,False,0.5323375,0.81
+K,swin_t,R,"focal, size 0.35",0.75,False,0.5326625,0.75
+K,swin_t,R,"lobar/whole-lung, size 1",0.03,True,0.49878750000000005,0.405
+K,swin_t,R,"lobar/whole-lung, size 1",0.05,True,0.49987499999999996,0.4675
+K,swin_t,R,"lobar/whole-lung, size 1",0.08,True,0.5003375,0.455
+K,swin_t,R,"lobar/whole-lung, size 1",0.12,True,0.5041125000000001,0.6
+K,swin_t,R,"lobar/whole-lung, size 1",0.18,True,0.5144249999999999,0.63
+K,swin_t,R,"lobar/whole-lung, size 1",0.27,True,0.529525,0.72
+K,swin_t,R,"lobar/whole-lung, size 1",0.4,True,0.549575,0.78
+K,swin_t,R,"lobar/whole-lung, size 1",0.55,False,0.5706,0.845
+K,swin_t,R,"lobar/whole-lung, size 1",0.75,False,0.5975,0.895
+K,swin_t,R,diffuse bilateral,0.03,True,0.5165125,0.9575
+K,swin_t,R,diffuse bilateral,0.05,True,0.53995,0.99
+K,swin_t,R,diffuse bilateral,0.08,True,0.5990125000000001,1.0
+K,swin_t,R,diffuse bilateral,0.12,True,0.67605,1.0
+K,swin_t,R,diffuse bilateral,0.18,True,0.7663125,0.995
+K,swin_t,R,diffuse bilateral,0.27,True,0.8216375,0.965
+K,swin_t,R,diffuse bilateral,0.4,True,0.8283750000000001,0.925
+K,swin_t,R,diffuse bilateral,0.55,False,0.798675,0.885
+K,swin_t,R,diffuse bilateral,0.75,False,0.7409250000000001,0.83
+R,resnet50,K,"focal, size 0.35",0.03,True,0.5029125000000001,0.62
+R,resnet50,K,"focal, size 0.35",0.05,True,0.5046249999999999,0.6325
+R,resnet50,K,"focal, size 0.35",0.08,True,0.5076750000000001,0.69
+R,resnet50,K,"focal, size 0.35",0.12,True,0.5172875,0.785
+R,resnet50,K,"focal, size 0.35",0.18,True,0.5312625000000001,0.815
+R,resnet50,K,"focal, size 0.35",0.27,True,0.5490625,0.895
+R,resnet50,K,"focal, size 0.35",0.4,True,0.581875,0.935
+R,resnet50,K,"focal, size 0.35",0.55,False,0.6008875,0.92
+R,resnet50,K,"focal, size 0.35",0.75,False,0.620425,0.94
+R,resnet50,K,"lobar/whole-lung, size 1",0.03,True,0.5064500000000001,0.7
+R,resnet50,K,"lobar/whole-lung, size 1",0.05,True,0.5084750000000001,0.76
+R,resnet50,K,"lobar/whole-lung, size 1",0.08,True,0.5175875000000001,0.785
+R,resnet50,K,"lobar/whole-lung, size 1",0.12,True,0.5254000000000001,0.815
+R,resnet50,K,"lobar/whole-lung, size 1",0.18,True,0.5512625,0.815
+R,resnet50,K,"lobar/whole-lung, size 1",0.27,True,0.574925,0.91
+R,resnet50,K,"lobar/whole-lung, size 1",0.4,True,0.6582875,0.96
+R,resnet50,K,"lobar/whole-lung, size 1",0.55,False,0.74645,0.97
+R,resnet50,K,"lobar/whole-lung, size 1",0.75,False,0.8107249999999999,0.975
+R,resnet50,K,diffuse bilateral,0.03,True,0.5291375,0.885
+R,resnet50,K,diffuse bilateral,0.05,True,0.5622375000000001,0.96
+R,resnet50,K,diffuse bilateral,0.08,True,0.6351749999999999,1.0
+R,resnet50,K,diffuse bilateral,0.12,True,0.7662875000000001,1.0
+R,resnet50,K,diffuse bilateral,0.18,True,0.9352375,1.0
+R,resnet50,K,diffuse bilateral,0.27,True,0.9961249999999998,0.995
+R,resnet50,K,diffuse bilateral,0.4,True,0.9987,0.995
+R,resnet50,K,diffuse bilateral,0.55,False,0.9968499999999999,0.995
+R,resnet50,K,diffuse bilateral,0.75,False,0.9930999999999999,0.995
+R,resnet50,R,"focal, size 0.35",0.03,True,0.50555,0.64
+R,resnet50,R,"focal, size 0.35",0.05,True,0.5081125,0.665
+R,resnet50,R,"focal, size 0.35",0.08,True,0.5246500000000001,0.76
+R,resnet50,R,"focal, size 0.35",0.12,True,0.5447124999999999,0.785
+R,resnet50,R,"focal, size 0.35",0.18,True,0.59135,0.8275
+R,resnet50,R,"focal, size 0.35",0.27,True,0.629375,0.9225
+R,resnet50,R,"focal, size 0.35",0.4,True,0.6535625,0.915
+R,resnet50,R,"focal, size 0.35",0.55,False,0.6514625,0.895
+R,resnet50,R,"focal, size 0.35",0.75,False,0.64515,0.875
+R,resnet50,R,"lobar/whole-lung, size 1",0.03,True,0.50905,0.6675
+R,resnet50,R,"lobar/whole-lung, size 1",0.05,True,0.517925,0.7575
+R,resnet50,R,"lobar/whole-lung, size 1",0.08,True,0.53165,0.785
+R,resnet50,R,"lobar/whole-lung, size 1",0.12,True,0.5529,0.835
+R,resnet50,R,"lobar/whole-lung, size 1",0.18,True,0.5932375000000001,0.875
+R,resnet50,R,"lobar/whole-lung, size 1",0.27,True,0.649475,0.915
+R,resnet50,R,"lobar/whole-lung, size 1",0.4,True,0.735625,0.96
+R,resnet50,R,"lobar/whole-lung, size 1",0.55,False,0.7991624999999999,0.975
+R,resnet50,R,"lobar/whole-lung, size 1",0.75,False,0.8791249999999999,0.995
+R,resnet50,R,diffuse bilateral,0.03,True,0.5794875,0.96
+R,resnet50,R,diffuse bilateral,0.05,True,0.6798750000000001,0.995
+R,resnet50,R,diffuse bilateral,0.08,True,0.8445124999999999,1.0
+R,resnet50,R,diffuse bilateral,0.12,True,0.9526499999999999,1.0
+R,resnet50,R,diffuse bilateral,0.18,True,0.994725,1.0
+R,resnet50,R,diffuse bilateral,0.27,True,0.9994,1.0
+R,resnet50,R,diffuse bilateral,0.4,True,0.9976499999999998,1.0
+R,resnet50,R,diffuse bilateral,0.55,False,0.9946499999999999,0.995
+R,resnet50,R,diffuse bilateral,0.75,False,0.9904999999999998,0.995
+R,densenet121,K,"focal, size 0.35",0.03,True,0.504375,0.7
+R,densenet121,K,"focal, size 0.35",0.05,True,0.5064625,0.7175
+R,densenet121,K,"focal, size 0.35",0.08,True,0.5123375,0.75
+R,densenet121,K,"focal, size 0.35",0.12,True,0.5279375000000001,0.805
+R,densenet121,K,"focal, size 0.35",0.18,True,0.5528875,0.81
+R,densenet121,K,"focal, size 0.35",0.27,True,0.6264125,0.895
+R,densenet121,K,"focal, size 0.35",0.4,True,0.6806125000000001,0.94
+R,densenet121,K,"focal, size 0.35",0.55,False,0.6712124999999999,0.95
+R,densenet121,K,"focal, size 0.35",0.75,False,0.6607624999999999,0.935
+R,densenet121,K,"lobar/whole-lung, size 1",0.03,True,0.5088374999999999,0.865
+R,densenet121,K,"lobar/whole-lung, size 1",0.05,True,0.51235,0.9025
+R,densenet121,K,"lobar/whole-lung, size 1",0.08,True,0.5217499999999999,0.89
+R,densenet121,K,"lobar/whole-lung, size 1",0.12,True,0.53435,0.89
+R,densenet121,K,"lobar/whole-lung, size 1",0.18,True,0.5692625,0.965
+R,densenet121,K,"lobar/whole-lung, size 1",0.27,True,0.623625,0.97
+R,densenet121,K,"lobar/whole-lung, size 1",0.4,True,0.7228999999999999,0.99
+R,densenet121,K,"lobar/whole-lung, size 1",0.55,False,0.812625,0.98
+R,densenet121,K,"lobar/whole-lung, size 1",0.75,False,0.8490875000000001,0.99
+R,densenet121,K,diffuse bilateral,0.03,True,0.5320999999999999,0.9675
+R,densenet121,K,diffuse bilateral,0.05,True,0.5673375,0.995
+R,densenet121,K,diffuse bilateral,0.08,True,0.6483249999999999,0.99
+R,densenet121,K,diffuse bilateral,0.12,True,0.7884625,1.0
+R,densenet121,K,diffuse bilateral,0.18,True,0.9342250000000001,1.0
+R,densenet121,K,diffuse bilateral,0.27,True,0.993725,1.0
+R,densenet121,K,diffuse bilateral,0.4,True,0.9998,1.0
+R,densenet121,K,diffuse bilateral,0.55,False,0.999775,1.0
+R,densenet121,K,diffuse bilateral,0.75,False,0.99895,1.0
+R,densenet121,R,"focal, size 0.35",0.03,True,0.5069750000000001,0.6475
+R,densenet121,R,"focal, size 0.35",0.05,True,0.5121625000000001,0.7225
+R,densenet121,R,"focal, size 0.35",0.08,True,0.5368999999999999,0.8125
+R,densenet121,R,"focal, size 0.35",0.12,True,0.5787125000000001,0.835
+R,densenet121,R,"focal, size 0.35",0.18,True,0.673125,0.92
+R,densenet121,R,"focal, size 0.35",0.27,True,0.728275,0.97
+R,densenet121,R,"focal, size 0.35",0.4,True,0.7469,0.95
+R,densenet121,R,"focal, size 0.35",0.55,False,0.7358875,0.95
+R,densenet121,R,"focal, size 0.35",0.75,False,0.682825,0.895
+R,densenet121,R,"lobar/whole-lung, size 1",0.03,True,0.5077375000000001,0.79
+R,densenet121,R,"lobar/whole-lung, size 1",0.05,True,0.515625,0.83
+R,densenet121,R,"lobar/whole-lung, size 1",0.08,True,0.5318875000000001,0.88
+R,densenet121,R,"lobar/whole-lung, size 1",0.12,True,0.5605,0.89
+R,densenet121,R,"lobar/whole-lung, size 1",0.18,True,0.6073000000000001,0.945
+R,densenet121,R,"lobar/whole-lung, size 1",0.27,True,0.7208249999999999,0.985
+R,densenet121,R,"lobar/whole-lung, size 1",0.4,True,0.8221375000000001,0.985
+R,densenet121,R,"lobar/whole-lung, size 1",0.55,False,0.8777625,0.995
+R,densenet121,R,"lobar/whole-lung, size 1",0.75,False,0.9139499999999999,0.995
+R,densenet121,R,diffuse bilateral,0.03,True,0.5664750000000001,0.985
+R,densenet121,R,diffuse bilateral,0.05,True,0.6640999999999999,0.99
+R,densenet121,R,diffuse bilateral,0.08,True,0.8366,1.0
+R,densenet121,R,diffuse bilateral,0.12,True,0.9624250000000001,1.0
+R,densenet121,R,diffuse bilateral,0.18,True,0.99865,1.0
+R,densenet121,R,diffuse bilateral,0.27,True,1.0,1.0
+R,densenet121,R,diffuse bilateral,0.4,True,1.0,1.0
+R,densenet121,R,diffuse bilateral,0.55,False,1.0,1.0
+R,densenet121,R,diffuse bilateral,0.75,False,1.0,1.0
+R,densenet_cxr,K,"focal, size 0.35",0.03,True,0.50295,0.565
+R,densenet_cxr,K,"focal, size 0.35",0.05,True,0.5029875,0.5625
+R,densenet_cxr,K,"focal, size 0.35",0.08,True,0.51515,0.6875
+R,densenet_cxr,K,"focal, size 0.35",0.12,True,0.5311625000000001,0.745
+R,densenet_cxr,K,"focal, size 0.35",0.18,True,0.553925,0.83
+R,densenet_cxr,K,"focal, size 0.35",0.27,True,0.6134875000000001,0.87
+R,densenet_cxr,K,"focal, size 0.35",0.4,True,0.6220375,0.865
+R,densenet_cxr,K,"focal, size 0.35",0.55,False,0.5996125,0.835
+R,densenet_cxr,K,"focal, size 0.35",0.75,False,0.5645749999999999,0.7775
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.03,True,0.501775,0.5625
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.05,True,0.5061625000000001,0.59
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.08,True,0.5100250000000001,0.63
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.12,True,0.5189625,0.665
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.18,True,0.5478000000000001,0.765
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.27,True,0.6317124999999999,0.875
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.4,True,0.7334875,0.91
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.55,False,0.8057875,0.945
+R,densenet_cxr,K,"lobar/whole-lung, size 1",0.75,False,0.7899375000000001,0.86
+R,densenet_cxr,K,diffuse bilateral,0.03,True,0.5090125,0.725
+R,densenet_cxr,K,diffuse bilateral,0.05,True,0.524325,0.825
+R,densenet_cxr,K,diffuse bilateral,0.08,True,0.555925,0.91
+R,densenet_cxr,K,diffuse bilateral,0.12,True,0.6135249999999999,0.98
+R,densenet_cxr,K,diffuse bilateral,0.18,True,0.7710124999999999,1.0
+R,densenet_cxr,K,diffuse bilateral,0.27,True,0.9447375,1.0
+R,densenet_cxr,K,diffuse bilateral,0.4,True,0.9975,1.0
+R,densenet_cxr,K,diffuse bilateral,0.55,False,0.999675,1.0
+R,densenet_cxr,K,diffuse bilateral,0.75,False,0.9954,1.0
+R,densenet_cxr,R,"focal, size 0.35",0.03,True,0.5101375,0.665
+R,densenet_cxr,R,"focal, size 0.35",0.05,True,0.5304375,0.7775
+R,densenet_cxr,R,"focal, size 0.35",0.08,True,0.5571625,0.805
+R,densenet_cxr,R,"focal, size 0.35",0.12,True,0.6285,0.88
+R,densenet_cxr,R,"focal, size 0.35",0.18,True,0.7196625,0.93
+R,densenet_cxr,R,"focal, size 0.35",0.27,True,0.7319249999999999,0.965
+R,densenet_cxr,R,"focal, size 0.35",0.4,True,0.7436500000000001,0.95
+R,densenet_cxr,R,"focal, size 0.35",0.55,False,0.73005,0.93
+R,densenet_cxr,R,"focal, size 0.35",0.75,False,0.6568625,0.9
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.03,True,0.506275,0.6825
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.05,True,0.5204249999999999,0.73
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.08,True,0.556175,0.88
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.12,True,0.62885,0.845
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.18,True,0.7297,0.93
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.27,True,0.84375,0.985
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.4,True,0.8921875,0.985
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.55,False,0.9185374999999999,0.99
+R,densenet_cxr,R,"lobar/whole-lung, size 1",0.75,False,0.9223249999999998,0.995
+R,densenet_cxr,R,diffuse bilateral,0.03,True,0.5421,0.945
+R,densenet_cxr,R,diffuse bilateral,0.05,True,0.5908249999999999,0.985
+R,densenet_cxr,R,diffuse bilateral,0.08,True,0.6931,0.99
+R,densenet_cxr,R,diffuse bilateral,0.12,True,0.8336625,1.0
+R,densenet_cxr,R,diffuse bilateral,0.18,True,0.9480500000000001,1.0
+R,densenet_cxr,R,diffuse bilateral,0.27,True,0.9968250000000001,1.0
+R,densenet_cxr,R,diffuse bilateral,0.4,True,1.0,1.0
+R,densenet_cxr,R,diffuse bilateral,0.55,False,1.0,1.0
+R,densenet_cxr,R,diffuse bilateral,0.75,False,1.0,1.0
+R,effnet_b0,K,"focal, size 0.35",0.03,True,0.5025375,0.685
+R,effnet_b0,K,"focal, size 0.35",0.05,True,0.5055875000000001,0.6675
+R,effnet_b0,K,"focal, size 0.35",0.08,True,0.5098,0.735
+R,effnet_b0,K,"focal, size 0.35",0.12,True,0.5248124999999999,0.7825
+R,effnet_b0,K,"focal, size 0.35",0.18,True,0.5326249999999999,0.79
+R,effnet_b0,K,"focal, size 0.35",0.27,True,0.5768000000000001,0.835
+R,effnet_b0,K,"focal, size 0.35",0.4,True,0.625375,0.91
+R,effnet_b0,K,"focal, size 0.35",0.55,False,0.623925,0.935
+R,effnet_b0,K,"focal, size 0.35",0.75,False,0.6018125000000001,0.82
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.03,True,0.505325,0.745
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.05,True,0.508775,0.7475
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.08,True,0.5174125,0.78
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.12,True,0.529025,0.7875
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.18,True,0.5588,0.84
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.27,True,0.6042000000000001,0.89
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.4,True,0.6938874999999999,0.935
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.55,False,0.7472,0.965
+R,effnet_b0,K,"lobar/whole-lung, size 1",0.75,False,0.7841499999999999,0.955
+R,effnet_b0,K,diffuse bilateral,0.03,True,0.5210625,0.86
+R,effnet_b0,K,diffuse bilateral,0.05,True,0.5548875,0.96
+R,effnet_b0,K,diffuse bilateral,0.08,True,0.627725,0.99
+R,effnet_b0,K,diffuse bilateral,0.12,True,0.7565500000000001,1.0
+R,effnet_b0,K,diffuse bilateral,0.18,True,0.9148499999999998,1.0
+R,effnet_b0,K,diffuse bilateral,0.27,True,0.993275,1.0
+R,effnet_b0,K,diffuse bilateral,0.4,True,0.9990000000000001,1.0
+R,effnet_b0,K,diffuse bilateral,0.55,False,0.9992750000000001,1.0
+R,effnet_b0,K,diffuse bilateral,0.75,False,0.9960249999999999,1.0
+R,effnet_b0,R,"focal, size 0.35",0.03,True,0.5056625,0.6625
+R,effnet_b0,R,"focal, size 0.35",0.05,True,0.5071,0.65
+R,effnet_b0,R,"focal, size 0.35",0.08,True,0.520225,0.755
+R,effnet_b0,R,"focal, size 0.35",0.12,True,0.54805,0.8025
+R,effnet_b0,R,"focal, size 0.35",0.18,True,0.6132749999999999,0.885
+R,effnet_b0,R,"focal, size 0.35",0.27,True,0.6651,0.95
+R,effnet_b0,R,"focal, size 0.35",0.4,True,0.7002125000000001,0.97
+R,effnet_b0,R,"focal, size 0.35",0.55,False,0.6919874999999999,0.925
+R,effnet_b0,R,"focal, size 0.35",0.75,False,0.6455124999999999,0.86
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.03,True,0.5081375,0.7425
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.05,True,0.5150125,0.765
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.08,True,0.5279,0.81
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.12,True,0.5546875,0.855
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.18,True,0.5910625,0.905
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.27,True,0.6784250000000001,0.96
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.4,True,0.7664124999999999,0.98
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.55,False,0.8147125,0.98
+R,effnet_b0,R,"lobar/whole-lung, size 1",0.75,False,0.857575,0.985
+R,effnet_b0,R,diffuse bilateral,0.03,True,0.550725,0.97
+R,effnet_b0,R,diffuse bilateral,0.05,True,0.6269375,0.995
+R,effnet_b0,R,diffuse bilateral,0.08,True,0.7825,1.0
+R,effnet_b0,R,diffuse bilateral,0.12,True,0.9235874999999999,1.0
+R,effnet_b0,R,diffuse bilateral,0.18,True,0.9904499999999998,1.0
+R,effnet_b0,R,diffuse bilateral,0.27,True,0.9995499999999999,1.0
+R,effnet_b0,R,diffuse bilateral,0.4,True,0.9999250000000001,1.0
+R,effnet_b0,R,diffuse bilateral,0.55,False,0.999125,1.0
+R,effnet_b0,R,diffuse bilateral,0.75,False,0.9957250000000001,1.0
+R,mobilenet_v3,K,"focal, size 0.35",0.03,True,0.5025624999999999,0.605
+R,mobilenet_v3,K,"focal, size 0.35",0.05,True,0.5021,0.57
+R,mobilenet_v3,K,"focal, size 0.35",0.08,True,0.5075624999999999,0.65
+R,mobilenet_v3,K,"focal, size 0.35",0.12,True,0.5206,0.745
+R,mobilenet_v3,K,"focal, size 0.35",0.18,True,0.5385875,0.8
+R,mobilenet_v3,K,"focal, size 0.35",0.27,True,0.5645749999999999,0.83
+R,mobilenet_v3,K,"focal, size 0.35",0.4,True,0.5998,0.87
+R,mobilenet_v3,K,"focal, size 0.35",0.55,False,0.59405,0.7425
+R,mobilenet_v3,K,"focal, size 0.35",0.75,False,0.5384875,0.6725
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.03,True,0.5036750000000001,0.635
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.05,True,0.5057125,0.6625
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.08,True,0.514825,0.73
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.12,True,0.52035,0.705
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.18,True,0.549225,0.77
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.27,True,0.5852249999999999,0.835
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.4,True,0.6611500000000001,0.91
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.55,False,0.7212375,0.92
+R,mobilenet_v3,K,"lobar/whole-lung, size 1",0.75,False,0.6966749999999999,0.875
+R,mobilenet_v3,K,diffuse bilateral,0.03,True,0.519475,0.77
+R,mobilenet_v3,K,diffuse bilateral,0.05,True,0.5431,0.86
+R,mobilenet_v3,K,diffuse bilateral,0.08,True,0.60955,0.945
+R,mobilenet_v3,K,diffuse bilateral,0.12,True,0.73455,1.0
+R,mobilenet_v3,K,diffuse bilateral,0.18,True,0.9025124999999999,1.0
+R,mobilenet_v3,K,diffuse bilateral,0.27,True,0.9885249999999999,1.0
+R,mobilenet_v3,K,diffuse bilateral,0.4,True,0.9971499999999999,1.0
+R,mobilenet_v3,K,diffuse bilateral,0.55,False,0.9964999999999999,1.0
+R,mobilenet_v3,K,diffuse bilateral,0.75,False,0.9950249999999997,1.0
+R,mobilenet_v3,R,"focal, size 0.35",0.03,True,0.5036499999999999,0.645
+R,mobilenet_v3,R,"focal, size 0.35",0.05,True,0.50615,0.675
+R,mobilenet_v3,R,"focal, size 0.35",0.08,True,0.5183375,0.7525
+R,mobilenet_v3,R,"focal, size 0.35",0.12,True,0.5353375,0.77
+R,mobilenet_v3,R,"focal, size 0.35",0.18,True,0.5858625,0.835
+R,mobilenet_v3,R,"focal, size 0.35",0.27,True,0.621775,0.91
+R,mobilenet_v3,R,"focal, size 0.35",0.4,True,0.6327875000000001,0.885
+R,mobilenet_v3,R,"focal, size 0.35",0.55,False,0.607975,0.795
+R,mobilenet_v3,R,"focal, size 0.35",0.75,False,0.5494,0.715
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.03,True,0.50485,0.6525
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.05,True,0.51145,0.725
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.08,True,0.5183625,0.7675
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.12,True,0.5398124999999999,0.805
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.18,True,0.572575,0.855
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.27,True,0.6397375,0.94
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.4,True,0.720925,0.96
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.55,False,0.7565125,0.965
+R,mobilenet_v3,R,"lobar/whole-lung, size 1",0.75,False,0.7653375,0.945
+R,mobilenet_v3,R,diffuse bilateral,0.03,True,0.5389125,0.93
+R,mobilenet_v3,R,diffuse bilateral,0.05,True,0.60345,0.975
+R,mobilenet_v3,R,diffuse bilateral,0.08,True,0.7687625,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.12,True,0.92655,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.18,True,0.990825,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.27,True,0.9995,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.4,True,0.999875,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.55,False,0.999675,1.0
+R,mobilenet_v3,R,diffuse bilateral,0.75,False,0.997825,1.0
+R,convnext_t,K,"focal, size 0.35",0.03,True,0.5023000000000001,0.635
+R,convnext_t,K,"focal, size 0.35",0.05,True,0.5038125000000001,0.665
+R,convnext_t,K,"focal, size 0.35",0.08,True,0.5099875,0.685
+R,convnext_t,K,"focal, size 0.35",0.12,True,0.5324874999999999,0.77
+R,convnext_t,K,"focal, size 0.35",0.18,True,0.5525625000000001,0.835
+R,convnext_t,K,"focal, size 0.35",0.27,True,0.6273249999999999,0.915
+R,convnext_t,K,"focal, size 0.35",0.4,True,0.6942625,0.945
+R,convnext_t,K,"focal, size 0.35",0.55,False,0.6969375,0.96
+R,convnext_t,K,"focal, size 0.35",0.75,False,0.701825,0.955
+R,convnext_t,K,"lobar/whole-lung, size 1",0.03,True,0.5039875,0.7475
+R,convnext_t,K,"lobar/whole-lung, size 1",0.05,True,0.5068125,0.775
+R,convnext_t,K,"lobar/whole-lung, size 1",0.08,True,0.5143,0.84
+R,convnext_t,K,"lobar/whole-lung, size 1",0.12,True,0.5252249999999999,0.855
+R,convnext_t,K,"lobar/whole-lung, size 1",0.18,True,0.557525,0.93
+R,convnext_t,K,"lobar/whole-lung, size 1",0.27,True,0.6100749999999999,0.94
+R,convnext_t,K,"lobar/whole-lung, size 1",0.4,True,0.702375,0.985
+R,convnext_t,K,"lobar/whole-lung, size 1",0.55,False,0.8305750000000001,1.0
+R,convnext_t,K,"lobar/whole-lung, size 1",0.75,False,0.875475,0.995
+R,convnext_t,K,diffuse bilateral,0.03,True,0.521575,0.915
+R,convnext_t,K,diffuse bilateral,0.05,True,0.54735,0.955
+R,convnext_t,K,diffuse bilateral,0.08,True,0.61045,0.995
+R,convnext_t,K,diffuse bilateral,0.12,True,0.7418875,1.0
+R,convnext_t,K,diffuse bilateral,0.18,True,0.92235,1.0
+R,convnext_t,K,diffuse bilateral,0.27,True,0.9900249999999999,1.0
+R,convnext_t,K,diffuse bilateral,0.4,True,0.99355,1.0
+R,convnext_t,K,diffuse bilateral,0.55,False,0.98425,0.99
+R,convnext_t,K,diffuse bilateral,0.75,False,0.96065,0.97
+R,convnext_t,R,"focal, size 0.35",0.03,True,0.50505,0.5925
+R,convnext_t,R,"focal, size 0.35",0.05,True,0.5082375,0.67
+R,convnext_t,R,"focal, size 0.35",0.08,True,0.5324500000000001,0.8025
+R,convnext_t,R,"focal, size 0.35",0.12,True,0.570925,0.7975
+R,convnext_t,R,"focal, size 0.35",0.18,True,0.6650874999999999,0.87
+R,convnext_t,R,"focal, size 0.35",0.27,True,0.745775,0.975
+R,convnext_t,R,"focal, size 0.35",0.4,True,0.7750874999999999,0.96
+R,convnext_t,R,"focal, size 0.35",0.55,False,0.7661000000000001,0.94
+R,convnext_t,R,"focal, size 0.35",0.75,False,0.7507625,0.97
+R,convnext_t,R,"lobar/whole-lung, size 1",0.03,True,0.5025625,0.56
+R,convnext_t,R,"lobar/whole-lung, size 1",0.05,True,0.506775,0.6725
+R,convnext_t,R,"lobar/whole-lung, size 1",0.08,True,0.5145375,0.7175
+R,convnext_t,R,"lobar/whole-lung, size 1",0.12,True,0.5407375000000001,0.8225
+R,convnext_t,R,"lobar/whole-lung, size 1",0.18,True,0.5800624999999999,0.8875
+R,convnext_t,R,"lobar/whole-lung, size 1",0.27,True,0.6734749999999999,0.945
+R,convnext_t,R,"lobar/whole-lung, size 1",0.4,True,0.7887625,0.99
+R,convnext_t,R,"lobar/whole-lung, size 1",0.55,False,0.8814125,1.0
+R,convnext_t,R,"lobar/whole-lung, size 1",0.75,False,0.9201749999999999,0.995
+R,convnext_t,R,diffuse bilateral,0.03,True,0.5444,0.935
+R,convnext_t,R,diffuse bilateral,0.05,True,0.6232,0.99
+R,convnext_t,R,diffuse bilateral,0.08,True,0.801925,1.0
+R,convnext_t,R,diffuse bilateral,0.12,True,0.943275,1.0
+R,convnext_t,R,diffuse bilateral,0.18,True,0.9947499999999999,1.0
+R,convnext_t,R,diffuse bilateral,0.27,True,0.9980499999999999,1.0
+R,convnext_t,R,diffuse bilateral,0.4,True,0.9953749999999999,1.0
+R,convnext_t,R,diffuse bilateral,0.55,False,0.9916749999999999,0.995
+R,convnext_t,R,diffuse bilateral,0.75,False,0.9850250000000002,0.99
+R,deit_s,K,"focal, size 0.35",0.03,True,0.503325,0.5375
+R,deit_s,K,"focal, size 0.35",0.05,True,0.5043,0.6325
+R,deit_s,K,"focal, size 0.35",0.08,True,0.512175,0.655
+R,deit_s,K,"focal, size 0.35",0.12,True,0.5300375,0.66
+R,deit_s,K,"focal, size 0.35",0.18,True,0.559975,0.845
+R,deit_s,K,"focal, size 0.35",0.27,True,0.65335,0.8725
+R,deit_s,K,"focal, size 0.35",0.4,True,0.7035125000000001,0.955
+R,deit_s,K,"focal, size 0.35",0.55,False,0.6781874999999999,0.935
+R,deit_s,K,"focal, size 0.35",0.75,False,0.6186250000000001,0.885
+R,deit_s,K,"lobar/whole-lung, size 1",0.03,True,0.5058,0.7375
+R,deit_s,K,"lobar/whole-lung, size 1",0.05,True,0.5106875,0.7175
+R,deit_s,K,"lobar/whole-lung, size 1",0.08,True,0.521475,0.7875
+R,deit_s,K,"lobar/whole-lung, size 1",0.12,True,0.5403249999999999,0.835
+R,deit_s,K,"lobar/whole-lung, size 1",0.18,True,0.5882750000000001,0.895
+R,deit_s,K,"lobar/whole-lung, size 1",0.27,True,0.6611374999999999,0.945
+R,deit_s,K,"lobar/whole-lung, size 1",0.4,True,0.7667250000000001,0.975
+R,deit_s,K,"lobar/whole-lung, size 1",0.55,False,0.8756125,0.99
+R,deit_s,K,"lobar/whole-lung, size 1",0.75,False,0.8939874999999999,0.985
+R,deit_s,K,diffuse bilateral,0.03,True,0.5207124999999999,0.925
+R,deit_s,K,diffuse bilateral,0.05,True,0.5453125000000001,0.97
+R,deit_s,K,diffuse bilateral,0.08,True,0.6035375000000001,0.985
+R,deit_s,K,diffuse bilateral,0.12,True,0.7160375000000001,1.0
+R,deit_s,K,diffuse bilateral,0.18,True,0.8976749999999999,1.0
+R,deit_s,K,diffuse bilateral,0.27,True,0.9892124999999998,1.0
+R,deit_s,K,diffuse bilateral,0.4,True,0.999475,1.0
+R,deit_s,K,diffuse bilateral,0.55,False,0.9980749999999999,0.99
+R,deit_s,K,diffuse bilateral,0.75,False,0.989775,0.985
+R,deit_s,R,"focal, size 0.35",0.03,True,0.5036125,0.575
+R,deit_s,R,"focal, size 0.35",0.05,True,0.5096625,0.6
+R,deit_s,R,"focal, size 0.35",0.08,True,0.5299625,0.69
+R,deit_s,R,"focal, size 0.35",0.12,True,0.5742,0.7675
+R,deit_s,R,"focal, size 0.35",0.18,True,0.687675,0.8575
+R,deit_s,R,"focal, size 0.35",0.27,True,0.7554875,0.9625
+R,deit_s,R,"focal, size 0.35",0.4,True,0.7604,0.955
+R,deit_s,R,"focal, size 0.35",0.55,False,0.7265874999999999,0.92
+R,deit_s,R,"focal, size 0.35",0.75,False,0.6711374999999999,0.9
+R,deit_s,R,"lobar/whole-lung, size 1",0.03,True,0.5036,0.565
+R,deit_s,R,"lobar/whole-lung, size 1",0.05,True,0.5112749999999999,0.67
+R,deit_s,R,"lobar/whole-lung, size 1",0.08,True,0.5227499999999999,0.7375
+R,deit_s,R,"lobar/whole-lung, size 1",0.12,True,0.551575,0.7875
+R,deit_s,R,"lobar/whole-lung, size 1",0.18,True,0.6092,0.865
+R,deit_s,R,"lobar/whole-lung, size 1",0.27,True,0.7347500000000001,0.935
+R,deit_s,R,"lobar/whole-lung, size 1",0.4,True,0.8530625000000001,0.99
+R,deit_s,R,"lobar/whole-lung, size 1",0.55,False,0.9163125,1.0
+R,deit_s,R,"lobar/whole-lung, size 1",0.75,False,0.9263374999999999,1.0
+R,deit_s,R,diffuse bilateral,0.03,True,0.5298375,0.92
+R,deit_s,R,diffuse bilateral,0.05,True,0.5876625,0.99
+R,deit_s,R,diffuse bilateral,0.08,True,0.7167875000000001,1.0
+R,deit_s,R,diffuse bilateral,0.12,True,0.8826874999999998,1.0
+R,deit_s,R,diffuse bilateral,0.18,True,0.9872,1.0
+R,deit_s,R,diffuse bilateral,0.27,True,1.0,1.0
+R,deit_s,R,diffuse bilateral,0.4,True,1.0,1.0
+R,deit_s,R,diffuse bilateral,0.55,False,1.0,1.0
+R,deit_s,R,diffuse bilateral,0.75,False,1.0,1.0
+R,swin_t,K,"focal, size 0.35",0.03,True,0.50285,0.6325
+R,swin_t,K,"focal, size 0.35",0.05,True,0.5044,0.665
+R,swin_t,K,"focal, size 0.35",0.08,True,0.5115999999999999,0.76
+R,swin_t,K,"focal, size 0.35",0.12,True,0.5309875,0.825
+R,swin_t,K,"focal, size 0.35",0.18,True,0.5612874999999999,0.845
+R,swin_t,K,"focal, size 0.35",0.27,True,0.6274625,0.93
+R,swin_t,K,"focal, size 0.35",0.4,True,0.6673874999999998,0.975
+R,swin_t,K,"focal, size 0.35",0.55,False,0.6712625,0.95
+R,swin_t,K,"focal, size 0.35",0.75,False,0.6564,0.955
+R,swin_t,K,"lobar/whole-lung, size 1",0.03,True,0.5022,0.655
+R,swin_t,K,"lobar/whole-lung, size 1",0.05,True,0.5051374999999999,0.6825
+R,swin_t,K,"lobar/whole-lung, size 1",0.08,True,0.5094875000000001,0.775
+R,swin_t,K,"lobar/whole-lung, size 1",0.12,True,0.518025,0.76
+R,swin_t,K,"lobar/whole-lung, size 1",0.18,True,0.540025,0.835
+R,swin_t,K,"lobar/whole-lung, size 1",0.27,True,0.578975,0.905
+R,swin_t,K,"lobar/whole-lung, size 1",0.4,True,0.6667000000000001,0.975
+R,swin_t,K,"lobar/whole-lung, size 1",0.55,False,0.7927374999999999,0.985
+R,swin_t,K,"lobar/whole-lung, size 1",0.75,False,0.8484125,0.995
+R,swin_t,K,diffuse bilateral,0.03,True,0.520475,0.915
+R,swin_t,K,diffuse bilateral,0.05,True,0.557125,0.97
+R,swin_t,K,diffuse bilateral,0.08,True,0.6451875,1.0
+R,swin_t,K,diffuse bilateral,0.12,True,0.8056125000000001,1.0
+R,swin_t,K,diffuse bilateral,0.18,True,0.9689,1.0
+R,swin_t,K,diffuse bilateral,0.27,True,0.9997999999999999,1.0
+R,swin_t,K,diffuse bilateral,0.4,True,1.0,1.0
+R,swin_t,K,diffuse bilateral,0.55,False,1.0,1.0
+R,swin_t,K,diffuse bilateral,0.75,False,1.0,1.0
+R,swin_t,R,"focal, size 0.35",0.03,True,0.505025,0.6775
+R,swin_t,R,"focal, size 0.35",0.05,True,0.5122249999999999,0.7225
+R,swin_t,R,"focal, size 0.35",0.08,True,0.53045,0.8725
+R,swin_t,R,"focal, size 0.35",0.12,True,0.5708625,0.8925
+R,swin_t,R,"focal, size 0.35",0.18,True,0.6553874999999999,0.965
+R,swin_t,R,"focal, size 0.35",0.27,True,0.7058374999999999,0.965
+R,swin_t,R,"focal, size 0.35",0.4,True,0.715325,0.955
+R,swin_t,R,"focal, size 0.35",0.55,False,0.680025,0.94
+R,swin_t,R,"focal, size 0.35",0.75,False,0.6581,0.94
+R,swin_t,R,"lobar/whole-lung, size 1",0.03,True,0.5037874999999999,0.655
+R,swin_t,R,"lobar/whole-lung, size 1",0.05,True,0.510375,0.725
+R,swin_t,R,"lobar/whole-lung, size 1",0.08,True,0.5171625,0.7975
+R,swin_t,R,"lobar/whole-lung, size 1",0.12,True,0.5356875,0.845
+R,swin_t,R,"lobar/whole-lung, size 1",0.18,True,0.5667375,0.845
+R,swin_t,R,"lobar/whole-lung, size 1",0.27,True,0.6509625,0.92
+R,swin_t,R,"lobar/whole-lung, size 1",0.4,True,0.7504875,0.9725
+R,swin_t,R,"lobar/whole-lung, size 1",0.55,False,0.8117125000000001,1.0
+R,swin_t,R,"lobar/whole-lung, size 1",0.75,False,0.8708250000000001,1.0
+R,swin_t,R,diffuse bilateral,0.03,True,0.5537624999999999,0.975
+R,swin_t,R,diffuse bilateral,0.05,True,0.649675,0.995
+R,swin_t,R,diffuse bilateral,0.08,True,0.8332999999999998,1.0
+R,swin_t,R,diffuse bilateral,0.12,True,0.959225,1.0
+R,swin_t,R,diffuse bilateral,0.18,True,0.9970500000000001,1.0
+R,swin_t,R,diffuse bilateral,0.27,True,1.0,1.0
+R,swin_t,R,diffuse bilateral,0.4,True,1.0,1.0
+R,swin_t,R,diffuse bilateral,0.55,False,1.0,1.0
+R,swin_t,R,diffuse bilateral,0.75,False,1.0,1.0

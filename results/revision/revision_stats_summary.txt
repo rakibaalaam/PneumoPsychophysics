@@ -1,0 +1,56 @@
+ANOVA n=96 (48 models x 2 backgrounds), residual df=85; C(train): F=1031.0, partial eta2=0.92, share of total SS=0.67; C(bg): F=227.9, partial eta2=0.73, share of total SS=0.15; C(arch): F=9.5, partial eta2=0.44, share of total SS=0.04; C(train):C(bg): F=129.4, partial eta2=0.60, share of total SS=0.08
+Architecture-level check: RSNA-trained PSI > Kermany-trained PSI in 8/8 architectures, Wilcoxon p=0.0078; median paired difference 0.112
+Real vs twin (per model and background): K/K x1: CCC 0.86, rho 0.97, bias +0.007 [LoA -0.004, +0.018]; K/R x1: CCC 0.81, rho 0.93, bias +0.008 [LoA -0.002, +0.019]; K/V x1: CCC 0.75, rho 0.94, bias +0.011 [LoA -0.002, +0.024]; R/K x1: CCC 0.71, rho 0.98, bias +0.022 [LoA +0.001, +0.044]; R/R x1: CCC 0.73, rho 0.98, bias +0.038 [LoA +0.015, +0.060]; R/V x1: CCC 0.57, rho 0.97, bias +0.039 [LoA +0.005, +0.072]; all/all x1: CCC 0.96, rho 0.98, bias +0.013 [LoA -0.020, +0.046]; K/K pooled densities: CCC 0.92, rho 0.95, bias +0.004; K/R pooled densities: CCC 0.92, rho 0.96, bias +0.005; K/V pooled densities: CCC 0.93, rho 0.98, bias +0.009; R/K pooled densities: CCC 0.93, rho 0.96, bias +0.011; R/R pooled densities: CCC 0.93, rho 0.98, bias +0.024; R/V pooled densities: CCC 0.92, rho 0.98, bias +0.025
+pc_long experiments: ['cd', 'dif', 'loc', 'out']
+PSI recomputed from pc_long vs released PSI: max abs difference 1.39e-16 over 144 model x background cells
+Contrast levels in Omega: K: [np.float64(0.03), np.float64(0.05), np.float64(0.08), np.float64(0.12), np.float64(0.18), np.float64(0.27), np.float64(0.4)]; R: [np.float64(0.03), np.float64(0.05), np.float64(0.08), np.float64(0.12), np.float64(0.18), np.float64(0.27), np.float64(0.4)]; V: [np.float64(0.03), np.float64(0.05), np.float64(0.08), np.float64(0.12), np.float64(0.18), np.float64(0.27), np.float64(0.4), np.float64(0.55)]
+VinDr PSI on common contrasts (c <= 0.40): K: rho(AUC) full 0.36 vs common 0.29 (full~common rho 0.96); R: rho(AUC) full 0.74 vs common 0.73 (full~common rho 0.99)
+ICC(1) of PSI across seeds: K-trained/K bg 0.48; K-trained/R bg 0.63; K-trained/V bg 0.33; R-trained/K bg 0.75; R-trained/R bg 0.76; R-trained/V bg 0.89
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] PSI on target-site normals: rho 0.36 [-0.14, 0.72], arch-perm p 0.1858; arch means rho 0.57 (exact p 0.1511); seed-dev rho 0.45; LOAO 0.22-0.54; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] In-domain test AUC: rho -0.02 [-0.54, 0.54], arch-perm p 0.9325; arch means rho 0.14 (exact p 0.7520); seed-dev rho 0.06; LOAO -0.19-0.24; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] False-positive rate on target-site normals (sign reversed): rho 0.55 [0.26, 0.70], arch-perm p 0.0004; arch means rho 0.93 (exact p 0.0022); seed-dev rho 0.48; LOAO 0.48-0.60; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Mean score on target-site normals (sign reversed): rho -0.14 [-0.60, 0.55], arch-perm p 0.6368; arch means rho 0.00 (exact p 1.0000); seed-dev rho 0.62; LOAO -0.34-0.05; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Delta rho: PSI minus In-domain test AUC: +0.38 [-0.31, +0.94]
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Delta rho: PSI minus False-positive rate on target-site normals (sign reversed): -0.19 [-0.53, +0.18]
+[VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Delta rho: PSI minus Mean score on target-site normals (sign reversed): +0.49 [-0.35, +1.12]
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] PSI on target-site normals: rho 0.74 [0.29, 0.94], arch-perm p 0.0050; arch means rho 0.83 (exact p 0.0154); seed-dev rho 0.61; LOAO 0.66-0.84; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] In-domain test AUC: rho 0.51 [-0.14, 0.89], arch-perm p 0.0905; arch means rho 0.45 (exact p 0.2675); seed-dev rho 0.56; LOAO 0.41-0.82; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] False-positive rate on target-site normals (sign reversed): rho 0.63 [0.10, 0.89], arch-perm p 0.0185; arch means rho 0.69 (exact p 0.0694); seed-dev rho 0.18; LOAO 0.49-0.74; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Mean score on target-site normals (sign reversed): rho -0.00 [-0.69, 0.71], arch-perm p 0.9950; arch means rho -0.07 (exact p 0.8820); seed-dev rho -0.21; LOAO -0.48-0.21; normals 2900.0
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Delta rho: PSI minus In-domain test AUC: +0.23 [-0.10, +0.63]
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Delta rho: PSI minus False-positive rate on target-site normals (sign reversed): +0.11 [-0.45, +0.70]
+[VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Delta rho: PSI minus Mean score on target-site normals (sign reversed): +0.74 [-0.29, +1.59]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] PSI on target-site normals: rho 0.36 [-0.24, 0.84], arch-perm p 0.1976; arch means rho 0.55 (exact p 0.1710); seed-dev rho 0.51; LOAO 0.18-0.61; normals 1477.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] In-domain test AUC: rho 0.37 [-0.28, 0.87], arch-perm p 0.1790; arch means rho 0.26 (exact p 0.5364); seed-dev rho 0.52; LOAO 0.17-0.57; normals 1477.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] False-positive rate on target-site normals (sign reversed): rho 0.44 [-0.01, 0.72], arch-perm p 0.0368; arch means rho 0.69 (exact p 0.0694); seed-dev rho 0.43; LOAO 0.28-0.56; normals 1477.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Mean score on target-site normals (sign reversed): rho 0.36 [-0.03, 0.79], arch-perm p 0.1038; arch means rho 0.40 (exact p 0.3268); seed-dev rho 0.52; LOAO 0.20-0.51; normals 1477.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Delta rho: PSI minus In-domain test AUC: -0.01 [-0.85, +0.89]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Delta rho: PSI minus False-positive rate on target-site normals (sign reversed): -0.08 [-0.39, +0.38]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Delta rho: PSI minus Mean score on target-site normals (sign reversed): -0.00 [-0.82, +0.73]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] PSI on target-site normals: rho 0.45 [-0.15, 0.80], arch-perm p 0.1086; arch means rho 0.69 (exact p 0.0694); seed-dev rho 0.07; LOAO 0.23-0.58; normals 34.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] In-domain test AUC: rho 0.66 [0.20, 0.85], arch-perm p 0.0026; arch means rho 0.83 (exact p 0.0154); seed-dev rho 0.30; LOAO 0.50-0.76; normals 34.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] False-positive rate on target-site normals (sign reversed): rho 0.12 [-0.38, 0.50], arch-perm p 0.6694; arch means rho -0.14 (exact p 0.7520); seed-dev rho -0.03; LOAO -0.07-0.28; normals 34.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Mean score on target-site normals (sign reversed): rho -0.26 [-0.54, 0.18], arch-perm p 0.3146; arch means rho -0.60 (exact p 0.1323); seed-dev rho 0.05; LOAO -0.37--0.09; normals 34.0
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Delta rho: PSI minus In-domain test AUC: -0.20 [-0.66, +0.10]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Delta rho: PSI minus False-positive rate on target-site normals (sign reversed): +0.33 [-0.38, +0.99]
+[Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Delta rho: PSI minus Mean score on target-site normals (sign reversed): +0.71 [-0.18, +1.22]
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] PSI on target-site normals: configuration 0.036, single-seed 0.029 (best 0.874)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] In-domain test AUC: configuration 0.095, single-seed 0.132 (best 0.874)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] False-positive rate on target-site normals (sign reversed): configuration 0.000, single-seed 0.025 (best 0.874)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Mean score on target-site normals (sign reversed): configuration 0.091, single-seed 0.053 (best 0.874)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | Kermany-trained] Random choice (expected): configuration 0.059, single-seed 0.059 (best 0.874)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] PSI on target-site normals: configuration 0.000, single-seed 0.006 (best 0.939)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] In-domain test AUC: configuration 0.016, single-seed 0.010 (best 0.939)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] False-positive rate on target-site normals (sign reversed): configuration 0.000, single-seed 0.004 (best 0.939)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Mean score on target-site normals (sign reversed): configuration 0.035, single-seed 0.036 (best 0.939)
+[regret | VinDr AUC (images disjoint from PSI backgrounds) | RSNA-trained] Random choice (expected): configuration 0.026, single-seed 0.027 (best 0.939)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] PSI on target-site normals: configuration 0.033, single-seed 0.036 (best 0.935)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] In-domain test AUC: configuration 0.030, single-seed 0.034 (best 0.935)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] False-positive rate on target-site normals (sign reversed): configuration 0.011, single-seed 0.015 (best 0.935)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Mean score on target-site normals (sign reversed): configuration 0.030, single-seed 0.021 (best 0.935)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | Kermany-trained] Random choice (expected): configuration 0.029, single-seed 0.032 (best 0.935)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] PSI on target-site normals: configuration 0.020, single-seed 0.022 (best 0.927)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] In-domain test AUC: configuration 0.020, single-seed 0.026 (best 0.927)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] False-positive rate on target-site normals (sign reversed): configuration 0.026, single-seed 0.037 (best 0.927)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Mean score on target-site normals (sign reversed): configuration 0.051, single-seed 0.085 (best 0.927)
+[regret | Cross-cohort AUC (Kermany <-> RSNA, full test set) | RSNA-trained] Random choice (expected): configuration 0.029, single-seed 0.041 (best 0.927)

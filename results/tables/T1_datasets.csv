@@ -1,0 +1,11 @@
+Cohort,Description,N,Positive,Negative,Prevalence,Age,Female,AP_view
+K_train,Kermany training (patient-level split),4515,3367,1148,0.7457364341085271,1–5 y*,n/a,n/a
+K_val,"Kermany validation (early stopping, threshold, temperature)",717,516,201,0.7196652719665272,1–5 y*,n/a,n/a
+K_test,Kermany official test (pediatric test set),624,390,234,0.625,1–5 y*,n/a,n/a
+R_train,"RSNA adult training, size-matched to K_train",4515,1813,2702,0.4015503875968992,48 (35–58),0.44,0.42
+R_val,RSNA adult validation,1402,563,839,0.4015691868758916,49 (36–58),0.42,0.40
+R_test,RSNA adult test (Normal vs lung opacity),2803,1126,1677,0.40171245094541563,48 (35–58),0.42,0.41
+R_test_nn,RSNA adult 'no opacity / not normal' (confounder),2278,0,2278,0.0,52 (39–61),0.44,0.50
+R_ped,RSNA pediatric (<18 y): site shift without age shift,847,385,462,0.45454545454545453,13 (9–15),0.40,0.54
+V_test,"VinDr-CXR adult third site (normal vs opacity, ≥ 2 of 3 readers)",3838,838,3000,0.21834288692027098,adult (n/a),n/a,n/a
+V_test_nn,"VinDr-CXR other abnormality, no opacity (confounder)",1000,0,1000,0.0,adult (n/a),n/a,n/a

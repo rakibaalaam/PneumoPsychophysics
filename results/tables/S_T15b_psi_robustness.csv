@@ -1,0 +1,33 @@
+Target,Training population,Analysis,n,ρ,p
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),Runs (as in Table 15),24,"0.36 [-0.08, 0.71]",0.085
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),AUC on images disjoint from the psychophysics backgrounds (≥ 1477 normals),24,"0.39 [-0.02, 0.72]",0.056
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),Architecture means (seeds averaged),8,0.55,0.160
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),Within architecture (seed-to-seed deviations),24,0.51,0.012
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),Partial | in-domain AUC,24,0.41,0.050
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),Partial | false-positive rate on target normals,24,0.26,0.238
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),"Partial | in-domain AUC + score mean, SD and false-positive rate on target normals",24,0.32,0.167
+Cross-population AUC (Kermany ↔ RSNA),Pediatric (Kermany),"Comparison predictor: false-positive rate on target normals (sign reversed), instead of PSI",24,"0.44 [0.01, 0.76]",0.033
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),Runs (as in Table 15),24,"0.45 [0.06, 0.74]",0.027
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),AUC on images disjoint from the psychophysics backgrounds (≥ 34 normals),24,"0.46 [0.09, 0.71]",0.025
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),Architecture means (seeds averaged),8,0.69,0.058
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),Within architecture (seed-to-seed deviations),24,0.07,0.747
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),Partial | in-domain AUC,24,0.04,0.856
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),Partial | false-positive rate on target normals,24,0.46,0.027
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),"Partial | in-domain AUC + score mean, SD and false-positive rate on target normals",24,0.02,0.938
+Cross-population AUC (Kermany ↔ RSNA),Adult (RSNA),"Comparison predictor: false-positive rate on target normals (sign reversed), instead of PSI",24,"0.12 [-0.29, 0.47]",0.565
+VinDr third-site AUC,Pediatric (Kermany),Runs (as in Table 15),24,"0.35 [-0.07, 0.66]",0.093
+VinDr third-site AUC,Pediatric (Kermany),AUC on images disjoint from the psychophysics backgrounds (≥ 2900 normals),24,"0.36 [-0.07, 0.67]",0.088
+VinDr third-site AUC,Pediatric (Kermany),Architecture means (seeds averaged),8,0.57,0.139
+VinDr third-site AUC,Pediatric (Kermany),Within architecture (seed-to-seed deviations),24,0.45,0.026
+VinDr third-site AUC,Pediatric (Kermany),Partial | in-domain AUC,24,0.35,0.099
+VinDr third-site AUC,Pediatric (Kermany),Partial | false-positive rate on target normals,24,0.05,0.811
+VinDr third-site AUC,Pediatric (Kermany),"Partial | in-domain AUC + score mean, SD and false-positive rate on target normals",24,0.17,0.476
+VinDr third-site AUC,Pediatric (Kermany),"Comparison predictor: false-positive rate on target normals (sign reversed), instead of PSI",24,"0.54 [0.17, 0.77]",0.006
+VinDr third-site AUC,Adult (RSNA),Runs (as in Table 15),24,"0.74 [0.46, 0.89]",<0.001
+VinDr third-site AUC,Adult (RSNA),AUC on images disjoint from the psychophysics backgrounds (≥ 2900 normals),24,"0.74 [0.46, 0.89]",<0.001
+VinDr third-site AUC,Adult (RSNA),Architecture means (seeds averaged),8,0.83,0.010
+VinDr third-site AUC,Adult (RSNA),Within architecture (seed-to-seed deviations),24,0.62,0.001
+VinDr third-site AUC,Adult (RSNA),Partial | in-domain AUC,24,0.64,<0.001
+VinDr third-site AUC,Adult (RSNA),Partial | false-positive rate on target normals,24,0.72,<0.001
+VinDr third-site AUC,Adult (RSNA),"Partial | in-domain AUC + score mean, SD and false-positive rate on target normals",24,0.58,0.007
+VinDr third-site AUC,Adult (RSNA),"Comparison predictor: false-positive rate on target normals (sign reversed), instead of PSI",24,"0.63 [0.29, 0.85]",<0.001

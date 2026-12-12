@@ -1,0 +1,18 @@
+Observer,Stimuli,Most detectable size (hemithorax widths),"C–D slope, smaller lesions","C–D slope, larger lesions",Source
+"Radiologists, hilar region","chest radiographs (4AFC, simulated masses 1–10 mm)",≈ 0.019 (2.5 mm),-0.26,0.34,"Ogden et al. 2005, Proc SPIE 5749:263"
+"Radiologists, lung apex","chest radiographs (4AFC, simulated masses 1–10 mm)",≈ 0.027 (3.5 mm),-0.54,0.23,"Ogden et al. 2005, Proc SPIE 5749:263"
+"Radiologists, sub-diaphragmatic","chest radiographs (4AFC, simulated masses 1–10 mm)",≈ 0.042 (5.5 mm),-0.53,0.40,"Ogden et al. 2005, Proc SPIE 5749:263"
+"Human observers, mammograms †","mammographic backgrounds (2AFC, lesions > 1 mm)",–,–,0.30,"Burgess, Jacobson & Judy 2001, Med Phys 28:419"
+"Radiologists, chest nodules †",chest radiographs vs quantum noise alone,–,–,anatomical background raises the threshold ≈ 20× over quantum noise,"Samei, Flynn & Eyler 1999, Radiology 213:727"
+"Anatomical-noise theory, pediatric lungs",measured β = 3.02,–,−1 (signal-energy limit),0.51,"(β − 2)/2, Burgess et al. 2001"
+"Anatomical-noise theory, adult (RSNA) lungs",measured β = 2.89,–,−1 (signal-energy limit),0.45,"(β − 2)/2, Burgess et al. 2001"
+"Anatomical-noise theory, adult (VinDr) lungs",measured β = 2.80,–,−1 (signal-energy limit),0.40,"(β − 2)/2, Burgess et al. 2001"
+"Channelized Hotelling observer, pediatric backgrounds",this study (identical stimuli),0.35,-0.23,0.37,cell 19c
+"Channelized Hotelling observer, adult (RSNA) backgrounds",this study (identical stimuli),≤ 0.15,–,0.59,cell 19c
+"Channelized Hotelling observer, adult (VinDr) backgrounds",this study (identical stimuli),≤ 0.15,–,0.46,cell 19c
+"Networks, Pediatric (Kermany)-trained (1/8 estimable)","this study, pediatric backgrounds",0.70,-0.60,–,"Table 12, S12c"
+"Networks, Pediatric (Kermany)-trained (1/8 estimable)","this study, adult backgrounds (RSNA)",0.70,-0.97,–,"Table 12, S12c"
+"Networks, Pediatric (Kermany)-trained (6/8 estimable)","this study, adult backgrounds (VinDr)","0.60 [0.50, 0.70]","-0.41 [-0.43, -0.30]","0.09 [0.05, 0.14]; 0/3 in the human range","Table 12, S12c"
+"Networks, Adult (RSNA)-trained (8/8 estimable)","this study, pediatric backgrounds","0.70 [0.50, 0.70]","-0.62 [-0.76, -0.56]","0.11 [0.06, 0.14]; 0/3 in the human range","Table 12, S12c"
+"Networks, Adult (RSNA)-trained (8/8 estimable)","this study, adult backgrounds (RSNA)","0.50 [0.50, 0.55]","-1.10 [-1.25, -0.89]","0.33 [0.31, 0.42]; 3/6 in the human range","Table 12, S12c"
+"Networks, Adult (RSNA)-trained (8/8 estimable)","this study, adult backgrounds (VinDr)","0.60 [0.50, 0.70]","-0.95 [-1.11, -0.72]","0.11 [0.08, 0.16]; 0/4 in the human range","Table 12, S12c"

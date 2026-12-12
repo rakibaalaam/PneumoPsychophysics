@@ -1,0 +1,16 @@
+model,n,effect,df,F,p,partial_eta2,share_SS,estimate,se,ci_lo,ci_hi
+"OLS type II, Kermany + RSNA backgrounds (primary)",96,C(train),1.0,1031.0407871242064,2.670830435502046e-49,0.9238379089898439,0.6696586696743021,,,,
+"OLS type II, Kermany + RSNA backgrounds (primary)",96,C(bg),1.0,227.91989158875947,8.857898502149819e-26,0.7283649832280162,0.1480334563866804,,,,
+"OLS type II, Kermany + RSNA backgrounds (primary)",96,C(arch),7.0,9.469082137851318,1.2259196406811024e-08,0.4381412521505526,0.043051032691051296,,,,
+"OLS type II, Kermany + RSNA backgrounds (primary)",96,C(train):C(bg),1.0,129.40696539113802,9.226239510177621e-19,0.6035576556716041,0.08404953263985515,,,,
+"OLS type II, Kermany + RSNA backgrounds (primary)",96,Residual,85.0,,,0.5,0.05520730860811094,,,,
+"OLS type II, all three background cohorts",144,C(train),1.0,1851.4374074478021,3.730729498179265e-79,0.933919729567326,0.7186547734679757,,,,
+"OLS type II, all three background cohorts",144,C(bg),2.0,165.8577734154483,1.2682266123825164e-36,0.7168886999859655,0.1287588552573223,,,,
+"OLS type II, all three background cohorts",144,C(arch),7.0,14.0441881292294,1.6731331531245476e-13,0.428719243647231,0.03815978848956187,,,,
+"OLS type II, all three background cohorts",144,C(train):C(bg),2.0,81.89598455075978,8.472175019038557e-24,0.5556188304611289,0.06357756410074307,,,,
+"OLS type II, all three background cohorts",144,Residual,131.0,,,0.5,0.050849018684396986,,,,
+"Mixed model: configuration random intercept, run nested within configuration",96,Intercept,,,4.424451568304062e-08,,,0.023516517857142812,0.004296813032012704,0.015094919066095561,0.03193811664819006
+"Mixed model: configuration random intercept, run nested within configuration",96,C(train)[T.R],,,2.8527326656971155e-30,,,0.06947533482142856,0.006076611264853827,0.05756539559426468,0.08138527404859244
+"Mixed model: configuration random intercept, run nested within configuration",96,C(bg)[T.R],,,0.0006100956355097823,,,0.012469233630952387,0.0036384360756700524,0.0053380299625878334,0.01960043729931694
+"Mixed model: configuration random intercept, run nested within configuration",96,C(train)[T.R]:C(bg)[T.R],,,1.1584284361372836e-49,,,0.07623495783730158,0.005145525644040128,0.06614991289345566,0.0863200027811475
+"Mixed model: configuration random intercept, run nested within configuration",96,run Var,,,0.008036745288720427,,,1.7892883346832895,0.6750701261206843,0.46617520044783634,3.1124014689187427

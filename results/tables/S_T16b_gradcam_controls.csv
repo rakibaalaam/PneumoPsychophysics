@@ -1,0 +1,11 @@
+Training population,Target,n,degenerate,hit,chance,hit_ratio,lift,ceil,lift_norm,lung_energy,rho_causal,dlift,dlift_norm,dlift_resp,dlift_nonresp,rho_dS,frac_up
+Pediatric (Kermany),real RSNA boxes,300.0,0.306,0.276,0.122,2.255,1.599,8.1,0.09,0.395,0.104,,,,,,
+Pediatric (Kermany),real VinDr boxes,300.0,1.875,0.186,0.078,2.374,1.462,11.255,0.048,0.332,0.285,,,,,,
+Pediatric (Kermany),"synthetic, pediatric backgrounds",400.0,3.646,0.067,0.022,3.106,1.618,18.578,0.037,,,3.644,0.149,4.652,2.437,0.34,0.806
+Pediatric (Kermany),"synthetic, adult (RSNA) backgrounds",400.0,4.906,0.057,0.02,2.809,1.513,19.152,0.03,,,3.384,0.131,4.378,2.091,0.355,0.821
+Pediatric (Kermany),"synthetic, adult (VinDr) backgrounds",200.0,9.271,0.039,0.022,1.732,1.144,18.272,0.008,,,2.753,0.097,3.738,1.657,0.332,0.804
+Adult (RSNA),real RSNA boxes,300.0,0.375,0.492,0.122,4.019,2.295,8.1,0.195,0.458,0.264,,,,,,
+Adult (RSNA),real VinDr boxes,300.0,1.264,0.424,0.078,5.412,2.627,11.255,0.171,0.42,0.249,,,,,,
+Adult (RSNA),"synthetic, pediatric backgrounds",400.0,2.375,0.183,0.022,8.476,2.955,18.578,0.117,,,5.488,0.261,6.442,4.119,0.294,0.933
+Adult (RSNA),"synthetic, adult (RSNA) backgrounds",400.0,3.854,0.26,0.021,12.631,4.15,19.152,0.183,,,6.537,0.319,7.27,4.992,0.212,0.962
+Adult (RSNA),"synthetic, adult (VinDr) backgrounds",200.0,3.979,0.213,0.023,9.456,3.33,18.272,0.142,,,5.713,0.28,6.975,3.689,0.347,0.925

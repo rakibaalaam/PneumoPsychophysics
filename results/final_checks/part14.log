@@ -1,0 +1,230 @@
+PROFILE=full  seeds=[0, 1, 2]  archs=8  directions=['K', 'R']
+⚠️  No GPU detected. Select Runtime ▸ Change runtime type ▸ T4 GPU, or training will take days.
+Device: cpu | GPU: -
+Drive root: <drive>
+[2026-12-10 15:39:29] Session started · profile=full · device=cpu
+[2026-12-10 15:39:29] Loaded meta.csv (17701 rows)
+cls        LungOpacity  Normal  NotNormal  bacterial  normal  viral
+cohort                                                             
+K_test               0       0          0        242     234    148
+K_train              0       0          0       2211    1148   1156
+K_val                0       0          0        327     201    189
+R_ped              385     462          0          0       0      0
+R_test            1126    1677          0          0       0      0
+R_test_nn            0       0       2278          0       0      0
+R_train           1813    2702          0          0       0      0
+R_val              563     839          0          0       0      0
+{'K_test': 624, 'K_train': 4515, 'K_val': 717, 'R_test': 2803, 'R_train': 4515, 'R_val': 1402, 'R_ped': 847, 'R_test_nn': 2278} | cache: (17701, 256, 256) 1.16 GB
+      cohort     n  ...  median_max_r_K  median_max_r_R
+0     K_test   624  ...        0.561491        0.427765
+1      K_val   717  ...        0.568314        0.427957
+2      R_ped   847  ...        0.353682        0.465884
+3     R_test  2803  ...        0.417901        0.557329
+4  R_test_nn  2278  ...        0.415111        0.530679
+5      R_val  1402  ...        0.420955        0.550064
+
+[6 rows x 6 columns]
+Evaluation images excluded as near-duplicates: 0
+Segmentation backend: pspnet · mask QC pass rate: 0.993 (K_test 0.987, R_test 0.994)
+VinDr-CXR: 3838 test images (838 opacity), 1000 other-abnormality images; mask QC pass 0.999; near-duplicates of training images: 0
+Third site (VinDr-CXR): loaded · real-lesion cache key d8440e6f99 · Grad-CAM cache key 284100b96b
+      Cohort                                                       Description     N  Positive  Negative  Prevalence          Age Female AP_view
+0    K_train                            Kermany training (patient-level split)  4515      3367      1148    0.745736       1–5 y*    n/a     n/a
+1      K_val       Kermany validation (early stopping, threshold, temperature)   717       516       201    0.719665       1–5 y*    n/a     n/a
+2     K_test                        Kermany official test (pediatric test set)   624       390       234    0.625000       1–5 y*    n/a     n/a
+3    R_train                      RSNA adult training, size-matched to K_train  4515      1813      2702    0.401550   48 (35–58)   0.44    0.42
+4      R_val                                             RSNA adult validation  1402       563       839    0.401569   49 (36–58)   0.42    0.40
+5     R_test                          RSNA adult test (Normal vs lung opacity)  2803      1126      1677    0.401712   48 (35–58)   0.42    0.41
+6  R_test_nn                 RSNA adult 'no opacity / not normal' (confounder)  2278         0      2278    0.000000   52 (39–61)   0.44    0.50
+7      R_ped              RSNA pediatric (<18 y): site shift without age shift   847       385       462    0.454545    13 (9–15)   0.40    0.54
+8     V_test  VinDr-CXR adult third site (normal vs opacity, ≥ 2 of 3 readers)  3838       838      3000    0.218343  adult (n/a)    n/a     n/a
+9  V_test_nn              VinDr-CXR other abnormality, no opacity (confounder)  1000         0      1000    0.000000  adult (n/a)    n/a     n/a
+      cohort     n  near_dup_vs_Kermany_train  near_dup_vs_RSNA_train  median_max_r_K  median_max_r_R
+0     K_test   624                          0                       0        0.561491        0.427765
+1      K_val   717                          0                       0        0.568314        0.427957
+2      R_ped   847                          0                       0        0.353682        0.465884
+3     R_test  2803                          0                       0        0.417901        0.557329
+4  R_test_nn  2278                          0                       0        0.415111        0.530679
+5      R_val  1402                          0                       0        0.420955        0.550064
+6     V_test  3838                          0                       0        0.462601        0.521059
+7  V_test_nn  1000                          0                       0        0.477408        0.523615
+      Dataset Features (no pixels of the lungs)  CV AUC (train pool)     Test AUC [95% CI]
+0     Kermany    image size only (w, h, aspect)             0.917410  0.880 [0.850, 0.906]
+1     Kermany      size + file size + intensity             0.999396  0.522 [0.475, 0.571]
+2  RSNA adult        view position only (AP/PA)             0.801921  0.789 [0.773, 0.805]
+3  RSNA adult      view + sex + age + intensity             0.820262  0.809 [0.791, 0.827]
+   Dataset     Feature  AUC (train pool) median neg / pos (train pool)  AUC (test) median neg / pos (test)
+   Kermany      orig_w             0.120           1.64e+03 / 1.17e+03       0.050     1.76e+03 / 1.11e+03
+   Kermany      orig_h             0.083                1.32e+03 / 776       0.080          1.32e+03 / 736
+   Kermany      aspect             0.866                   1.22 / 1.49       0.704             1.35 / 1.51
+   Kermany     file_kb             0.002                    533 / 70.7       0.073              169 / 61.8
+   Kermany bits_per_px             0.001                  2.03 / 0.641       0.444           0.658 / 0.625
+   Kermany    mean_int             0.519                 0.479 / 0.483       0.427           0.487 / 0.469
+   Kermany     std_int             0.296                 0.241 / 0.214       0.337           0.238 / 0.215
+RSNA adult       is_ap             0.802                         0 / 1       0.789                   0 / 1
+RSNA adult         age             0.531                       48 / 50       0.526                 48 / 49
+RSNA adult    mean_int             0.444                 0.483 / 0.463       0.442           0.487 / 0.465
+RSNA adult     std_int             0.350                 0.248 / 0.215       0.337           0.249 / 0.215
+RSNA adult bits_per_px             0.305                  1.11 / 0.927       0.323            1.11 / 0.955
+{'K': 234, 'R': 1674, 'V': 400} images with lung-field NPS
+               Population  Images     β median [IQR]  Predicted C–D slope (β−2)/2                      Mann–Whitney p
+0     Pediatric (Kermany)     234  3.02 [2.87, 3.17]                     0.510118  1.31e-10 (pediatric vs RSNA adult)
+1            Adult (RSNA)    1674  2.89 [2.68, 3.10]                     0.446076                                    
+2  Adult (VinDr, Vietnam)     400  2.80 [2.58, 3.02]                     0.400724                                    
+[2026-12-10 15:39:50] Training grid finished in 0.0 min
+              run  best_val_auc  best_epoch  epochs_run  train_minutes
+    K_resnet50_s0      0.999012          14          19       6.713086
+ K_densenet121_s0      0.999817           9          14       6.019874
+K_densenet_cxr_s0      0.998207           9          14       5.908793
+   K_effnet_b0_s0      0.997831           4           9       2.196149
+K_mobilenet_v3_s0      0.998939          20          20       3.042443
+  K_convnext_t_s0      0.999682           9          14       6.886569
+      K_deit_s_s0      0.999643          16          20       5.442542
+      K_swin_t_s0      0.999817          14          19       9.793832
+    R_resnet50_s0      0.983933           8          13       4.717555
+ R_densenet121_s0      0.986699           8          13       5.731859
+R_densenet_cxr_s0      0.983103          16          20       8.708321
+   R_effnet_b0_s0      0.980916          13          18       4.351042
+R_mobilenet_v3_s0      0.981393          14          19       2.931785
+  R_convnext_t_s0      0.988289           5          10       5.014486
+      R_deit_s_s0      0.985168           8          13       3.710291
+      R_swin_t_s0      0.985309           2           7       3.819731
+    K_resnet50_s1      0.998414           6          11       3.898326
+ K_densenet121_s1      0.999585           5          10       4.234389
+K_densenet_cxr_s1      0.998284           8          13       5.407972
+   K_effnet_b0_s1      0.998862          10          15       3.507842
+K_mobilenet_v3_s1      0.998592           9          14       2.088621
+  K_convnext_t_s1      0.999788           9          14       6.703318
+      K_deit_s_s1      0.999402           6          11       2.997054
+      K_swin_t_s1      0.999499           6          11       5.655861
+    R_resnet50_s1      0.981479          10          15       5.371441
+ R_densenet121_s1      0.985628           6          11       4.830076
+R_densenet_cxr_s1      0.984085          11          16       6.891962
+   R_effnet_b0_s1      0.982861          19          20       4.804322
+R_mobilenet_v3_s1      0.979782          13          18       2.718631
+  R_convnext_t_s1      0.986466           6          11       5.389329
+      R_deit_s_s1      0.984536           7          12       3.250077
+      R_swin_t_s1      0.987874           7          12       6.624714
+    K_resnet50_s2      0.998722          12          17       6.053253
+ K_densenet121_s2      0.999585           4           9       3.838820
+K_densenet_cxr_s2      0.998645          14          19       7.994384
+   K_effnet_b0_s2      0.999007          13          18       4.167016
+K_mobilenet_v3_s2      0.999214          11          16       2.360939
+  K_convnext_t_s2      0.999629           8          13       6.072038
+      K_deit_s_s2      0.999354           8          13       3.346767
+      K_swin_t_s2      0.999740           4           9       4.452730
+    R_resnet50_s2      0.985592          11          16       5.683617
+ R_densenet121_s2      0.985933           4           9       3.855584
+R_densenet_cxr_s2      0.983484           7          12       5.054814
+   R_effnet_b0_s2      0.982672          10          15       3.578121
+R_mobilenet_v3_s2      0.979507           7          12       1.747643
+  R_convnext_t_s2      0.986535           5          10       4.982369
+      R_deit_s_s2      0.986242           7          12       3.264626
+      R_swin_t_s2      0.985632           2           7       3.686395
+[2026-12-10 15:39:50] Prediction caching finished in 0.0 min
+              params_m  gflops  cpu_ms_median  ...  size_mb  cpu_threads  v
+arch                                           ...                         
+resnet50         23.50    8.02         125.23  ...    94.02            2  2
+densenet121       6.95    5.51         121.84  ...    27.79            2  2
+densenet_cxr      6.95    5.51         112.62  ...    27.79            2  2
+effnet_b0         4.01    0.75          41.95  ...    16.03            2  2
+mobilenet_v3      4.20    0.42          29.84  ...    16.81            2  2
+convnext_t       27.82    8.89         120.28  ...   111.27            2  2
+deit_s           21.47    8.40         103.80  ...    85.88            2  2
+swin_t           27.52    8.96         154.76  ...   110.07            2  2
+
+[8 rows x 8 columns]
+Pediatric (Kermany): 200 backgrounds · 30200 stimuli (1.000 valid)
+Adult (RSNA): 200 backgrounds · 30200 stimuli (1.000 valid)
+Adult (VinDr, Vietnam): 100 backgrounds · 11700 stimuli (1.000 valid)
+Real RSNA opacities, contralateral reference (primary): median 0.069, IQR [-0.038, 0.177], n = 1347
+Real RSNA opacities, adjacent-ring reference (biased to 0): median -0.024, IQR [-0.091, 0.047], n = 1772
+Heart-equivalent contrast (airless lung), Pediatric (Kermany) normals: median 0.455, IQR [0.398, 0.506], n = 200
+Heart-equivalent contrast (airless lung), Adult (RSNA) normals: median 0.521, IQR [0.459, 0.591], n = 200
+Heart-equivalent contrast (airless lung), Adult (VinDr, Vietnam) normals: median 0.627, IQR [0.460, 0.732], n = 100
+[harness] cells 1-17, 17b and 19c definitions executed in 36 s
+   cohort  images  positives  negatives  patients  age_min  age_max
+    K_val     717        516        201       409      NaN      NaN
+    R_val    1402        563        839      1402     18.0     91.0
+   K_test     624        390        234       427      NaN      NaN
+   R_test    2803       1126       1677      2803     18.0     88.0
+R_test_nn    2278          0       2278      2278     18.0     90.0
+    R_ped     847        385        462       847      1.0     17.0
+   V_test    3838        838       3000      3838      NaN      NaN
+V_test_nn    1000          0       1000      1000      NaN      NaN
+  K_train    4515       3367       1148      2452      NaN      NaN
+  R_train    4515       1813       2702      4515      NaN      NaN
+VinDr PSI backgrounds: 100; also in the VinDr evaluation cohort: 100 (excluded from the AUC used for RQ2, which therefore uses 3738 images)
+[K-trained] RSNA children minus RSNA adults: -0.078 to -0.030; CIs exclude 0 in 8/8; Kermany children minus RSNA children: +0.079 to +0.141
+[R-trained] RSNA children minus RSNA adults: -0.029 to -0.013; CIs exclude 0 in 8/8; Kermany children minus RSNA children: -0.076 to -0.034
+Location-known CHO recomputed vs released (K): max |diff PC| = 0.000
+Location-known CHO recomputed vs released (R): max |diff PC| = 0.000
+Location-known CHO recomputed vs released (V): max |diff PC| = 0.000
+[search CHO] 343 s
+background       observer         morph  best_size  slope_below  slope_above       psi                  pc_by_size_at_c027
+         K location-known consolidation       0.35    -0.231725     0.367677  0.388512 0.867;0.903;0.926;0.846;0.820;0.825
+         K location-known  interstitial       0.25    -0.154626     0.284076  0.222595 0.715;0.681;0.723;0.703;0.665;0.679
+         K         search consolidation       0.25    -0.070295     0.096350  0.041702 0.518;0.561;0.537;0.522;0.524;0.507
+         K         search  interstitial        NaN          NaN          NaN -0.008357 0.478;0.490;0.499;0.481;0.507;0.493
+         R location-known consolidation       0.15          NaN     0.589438  0.410048 0.966;0.944;0.931;0.847;0.741;0.741
+         R location-known  interstitial       0.15          NaN     0.672562  0.264262 0.842;0.710;0.800;0.670;0.633;0.618
+         R         search consolidation       0.15          NaN     0.226008  0.069833 0.623;0.632;0.585;0.528;0.495;0.461
+         R         search  interstitial       0.35    -0.048208     0.368271  0.004769 0.496;0.500;0.551;0.515;0.491;0.482
+         V location-known consolidation       0.15          NaN     0.461506  0.336025 0.788;0.724;0.783;0.725;0.638;0.696
+         V location-known  interstitial       0.15          NaN     0.419616  0.202033 0.595;0.598;0.658;0.620;0.518;0.585
+         V         search consolidation       0.15          NaN     0.145039  0.022092 0.560;0.497;0.483;0.484;0.495;0.483
+         V         search  interstitial       0.25    -0.206021     0.212611 -0.011050 0.510;0.493;0.491;0.481;0.488;0.463
+[texture] extraction 1129 s; same 600 lesions as the released table: True; sigma=6 c_eq vs released: max |diff| = 1.11e-16
+  sigma=6 R: median c_eq 0.136, noise-floor median 0.007, share above 95th pct of noise floor 0.34
+  sigma=6 V: median c_eq 0.165, noise-floor median -0.003, share above 95th pct of noise floor 0.40
+  sigma=1.5 R: median c_eq 0.128, noise-floor median 0.008, share above 95th pct of noise floor 0.33
+  sigma=1.5 V: median c_eq 0.159, noise-floor median -0.002, share above 95th pct of noise floor 0.39
+[texture] K_resnet50_s0 scored (313 s elapsed)
+[texture] K_densenet121_s0 scored (702 s elapsed)
+[texture] K_densenet_cxr_s0 scored (978 s elapsed)
+[texture] K_effnet_b0_s0 scored (1095 s elapsed)
+[texture] K_mobilenet_v3_s0 scored (1160 s elapsed)
+[texture] K_convnext_t_s0 scored (1411 s elapsed)
+[texture] K_deit_s_s0 scored (1634 s elapsed)
+[texture] K_swin_t_s0 scored (1940 s elapsed)
+[texture] R_resnet50_s0 scored (2218 s elapsed)
+[texture] R_densenet121_s0 scored (2503 s elapsed)
+[texture] R_densenet_cxr_s0 scored (2796 s elapsed)
+[texture] R_effnet_b0_s0 scored (2925 s elapsed)
+[texture] R_mobilenet_v3_s0 scored (3007 s elapsed)
+[texture] R_convnext_t_s0 scored (3266 s elapsed)
+[texture] R_deit_s_s0 scored (3483 s elapsed)
+[texture] R_swin_t_s0 scored (3831 s elapsed)
+[texture] K_resnet50_s1 scored (4141 s elapsed)
+[texture] K_densenet121_s1 scored (4467 s elapsed)
+[texture] K_densenet_cxr_s1 scored (4796 s elapsed)
+[texture] K_effnet_b0_s1 scored (4928 s elapsed)
+[texture] K_mobilenet_v3_s1 scored (5010 s elapsed)
+[texture] K_convnext_t_s1 scored (5283 s elapsed)
+[texture] K_deit_s_s1 scored (5508 s elapsed)
+[texture] K_swin_t_s1 scored (5799 s elapsed)
+[texture] R_resnet50_s1 scored (6096 s elapsed)
+[texture] R_densenet121_s1 scored (6405 s elapsed)
+[texture] R_densenet_cxr_s1 scored (6677 s elapsed)
+[texture] R_effnet_b0_s1 scored (6811 s elapsed)
+[texture] R_mobilenet_v3_s1 scored (6887 s elapsed)
+[texture] R_convnext_t_s1 scored (7160 s elapsed)
+[texture] R_deit_s_s1 scored (7403 s elapsed)
+[texture] R_swin_t_s1 scored (7762 s elapsed)
+[texture] K_resnet50_s2 scored (8090 s elapsed)
+[texture] K_densenet121_s2 scored (8412 s elapsed)
+[texture] K_densenet_cxr_s2 scored (8714 s elapsed)
+[texture] K_effnet_b0_s2 scored (8835 s elapsed)
+[texture] K_mobilenet_v3_s2 scored (8908 s elapsed)
+[texture] K_convnext_t_s2 scored (9226 s elapsed)
+[texture] K_deit_s_s2 scored (9471 s elapsed)
+[texture] K_swin_t_s2 scored (9803 s elapsed)
+[texture] R_resnet50_s2 scored (10088 s elapsed)
+[texture] R_densenet121_s2 scored (10394 s elapsed)
+[texture] R_densenet_cxr_s2 scored (10701 s elapsed)
+[texture] R_effnet_b0_s2 scored (10851 s elapsed)
+[texture] R_mobilenet_v3_s2 scored (10943 s elapsed)
+[texture] R_convnext_t_s2 scored (11234 s elapsed)
+[texture] R_deit_s_s2 scored (11472 s elapsed)
+[texture] R_swin_t_s2 scored (11817 s elapsed)
+done

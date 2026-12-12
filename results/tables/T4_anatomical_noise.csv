@@ -1,0 +1,4 @@
+Population,Images,β median [IQR],Predicted C–D slope (β−2)/2,Mann–Whitney p
+Pediatric (Kermany),234,"3.02 [2.87, 3.17]",0.5101181974867979,1.31e-10 (pediatric vs RSNA adult)
+Adult (RSNA),1674,"2.89 [2.68, 3.10]",0.44607550861999545,
+"Adult (VinDr, Vietnam)",400,"2.80 [2.58, 3.02]",0.4007243774472222,

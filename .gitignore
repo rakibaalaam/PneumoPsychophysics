@@ -1,0 +1,13 @@
+# credentials
+kaggle.json
+.env
+# data and model weights (not redistributed)
+data/
+*.pt
+*.pth
+*.ckpt
+*.dcm
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

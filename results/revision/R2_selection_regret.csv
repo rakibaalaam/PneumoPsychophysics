@@ -1,0 +1,21 @@
+target,training,signal,regret_configuration_means,regret_single_seed_mean,best_auc
+VinDr AUC (images disjoint from PSI backgrounds),Kermany-trained,PSI on target-site normals,0.03568080816393715,0.028587153320714376,0.8736811099223658
+VinDr AUC (images disjoint from PSI backgrounds),Kermany-trained,In-domain test AUC,0.09505603105368554,0.13238649768194666,0.8736811099223658
+VinDr AUC (images disjoint from PSI backgrounds),Kermany-trained,False-positive rate on target-site normals (sign reversed),0.0,0.025028735632183923,0.8736811099223658
+VinDr AUC (images disjoint from PSI backgrounds),Kermany-trained,Mean score on target-site normals (sign reversed),0.09082695525745488,0.05336193180259515,0.8736811099223658
+VinDr AUC (images disjoint from PSI backgrounds),Kermany-trained,Random choice (expected),0.0593221494115711,0.0593221494115711,0.8736811099223658
+VinDr AUC (images disjoint from PSI backgrounds),RSNA-trained,PSI on target-site normals,0.0,0.0062984528022384705,0.938570625188599
+VinDr AUC (images disjoint from PSI backgrounds),RSNA-trained,In-domain test AUC,0.016014594134913462,0.009684731023509677,0.938570625188599
+VinDr AUC (images disjoint from PSI backgrounds),RSNA-trained,False-positive rate on target-site normals (sign reversed),0.0,0.00398979507859439,0.938570625188599
+VinDr AUC (images disjoint from PSI backgrounds),RSNA-trained,Mean score on target-site normals (sign reversed),0.03545668394919488,0.03604936493567068,0.938570625188599
+VinDr AUC (images disjoint from PSI backgrounds),RSNA-trained,Random choice (expected),0.026334998148300565,0.02692767913477634,0.938570625188599
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",Kermany-trained,PSI on target-site normals,0.03296435986757795,0.036163442076532326,0.935495222692133
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",Kermany-trained,In-domain test AUC,0.03031100604317183,0.03429403771218801,0.935495222692133
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",Kermany-trained,False-positive rate on target-site normals (sign reversed),0.011039282911314063,0.015230967645358992,0.935495222692133
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",Kermany-trained,Mean score on target-site normals (sign reversed),0.03031100604317183,0.021221181781304093,0.935495222692133
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",Kermany-trained,Random choice (expected),0.028574039886981442,0.031773122095935954,0.935495222692133
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",RSNA-trained,PSI on target-site normals,0.020490905106289703,0.021575717729563865,0.9272664182920592
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",RSNA-trained,In-domain test AUC,0.020490905106289703,0.02629300898531665,0.9272664182920592
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",RSNA-trained,False-positive rate on target-site normals (sign reversed),0.025814522609394208,0.03745708232887712,0.9272664182920592
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",RSNA-trained,Mean score on target-site normals (sign reversed),0.05067389875082173,0.08451311271824087,0.9272664182920592
+"Cross-cohort AUC (Kermany <-> RSNA, full test set)",RSNA-trained,Random choice (expected),0.029462524654832248,0.04110508437431509,0.9272664182920592

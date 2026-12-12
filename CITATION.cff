@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Deep Networks as Radiological Observers: Machine Psychophysics of Pneumonia and Lung-Opacity Classifiers Across Chest Radiograph Cohorts"
+type: software
+license: MIT
+repository-code: "https://github.com/rakibaalaam/PneumoPsychophysics-JCCE"
+authors:
+  - family-names: Alam
+    given-names: Rakibul
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Melaka 75450, Malaysia"
+  - family-names: Sayeed
+    given-names: Md. Shohel
+    affiliation: "Centre for Intelligent Cloud Computing, CoE for Advanced Cloud, Faculty of Information Science and Technology, Multimedia University, 75450 Melaka, Malaysia"
+  - family-names: Abdul Razak
+    given-names: Siti Fatimah Binti
+    affiliation: "Centre for Intelligent Cloud Computing, CoE for Advanced Cloud, Faculty of Information Science and Technology, Multimedia University, 75450 Melaka, Malaysia"
+keywords:
+  - machine psychophysics
+  - signal detection theory
+  - chest radiography
+  - domain shift
+  - explainable artificial intelligence
+preferred-citation:
+  type: article
+  title: "Deep Networks as Radiological Observers: Machine Psychophysics of Pneumonia and Lung-Opacity Classifiers Across Chest Radiograph Cohorts"
+  journal: "Journal of Computational and Cognitive Engineering"
+  status: submitted
+  authors:
+    - family-names: Alam
+      given-names: Rakibul
+    - family-names: Sayeed
+      given-names: Md. Shohel
+    - family-names: Abdul Razak
+      given-names: Siti Fatimah Binti

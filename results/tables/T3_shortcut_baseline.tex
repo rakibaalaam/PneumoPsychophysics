@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Acquisition-shortcut baseline: logistic regression on metadata that carries no pathology signal. High AUC means a classifier can separate classes without looking at the lungs. A cross-validated AUC far above the test AUC means the artefact exists in the training pool but not in the test split (per-feature breakdown in S\_shortcut\_univariate).}
+\label{tab:T3_shortcut_baseline}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Dataset & Features (no pixels of the lungs) & CV AUC (train pool) & Test AUC [95\% CI] \\
+\midrule
+Kermany & image size only (w, h, aspect) & 0.917 & 0.880 [0.850, 0.906] \\
+Kermany & size + file size + intensity & 0.999 & 0.522 [0.475, 0.571] \\
+RSNA adult & view position only (AP/PA) & 0.802 & 0.789 [0.773, 0.805] \\
+RSNA adult & view + sex + age + intensity & 0.820 & 0.809 [0.791, 0.827] \\
+\bottomrule
+\end{tabular}}
+\end{table}

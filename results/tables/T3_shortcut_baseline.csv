@@ -1,0 +1,5 @@
+Dataset,Features (no pixels of the lungs),CV AUC (train pool),Test AUC [95% CI]
+Kermany,"image size only (w, h, aspect)",0.9174099448360584,"0.880 [0.850, 0.906]"
+Kermany,size + file size + intensity,0.9993955318793398,"0.522 [0.475, 0.571]"
+RSNA adult,view position only (AP/PA),0.8019213559078148,"0.789 [0.773, 0.805]"
+RSNA adult,view + sex + age + intensity,0.8202619185157094,"0.809 [0.791, 0.827]"
