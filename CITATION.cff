@@ -23,7 +23,7 @@ keywords:
 preferred-citation:
   type: article
   title: "Deep Networks as Radiological Observers: Machine Psychophysics of Pneumonia and Lung-Opacity Classifiers Across Chest Radiograph Cohorts"
-  journal: "Journal of Computational and Cognitive Engineering"
+  journal:
   status: submitted
   authors:
     - family-names: Alam
